@@ -1,0 +1,32 @@
+{
+ "2026120750937": {
+  "fecha": "2026-12-01",
+  "materia": "Otros",
+  "titulo": "CMPC concreta venta de su operación forestal en Argentina por US$ 170 millones",
+  "resumen": "Empresas CMPC S.A. informó que con fecha 1 de diciembre de 2026 se concretó el cierre de la venta de su operación forestal en Argentina y la recepción del pago acordado. Tras aplicar los ajustes correspondientes de capital de trabajo y deuda neta, la transacción generó una ganancia para la compañía.",
+  "importancia": "La venta genera un efecto positivo directo de US$ 7 millones tras impuestos en los resultados consolidados de la compañía.",
+  "cifras": [
+   {
+    "dato": "1 de diciembre de 2026",
+    "cita": "Santiago, 1 de diciembre de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "US$ 170 millones",
+    "cita": "venta de su operación forestal en Argentina por la suma de US$ 170 millones",
+    "comprobada": null
+   },
+   {
+    "dato": "US$ 7 millones después de impuestos",
+    "cita": "efecto positivo en los resultados consolidados de la Sociedad de US$7 millones después de impuestos.",
+    "comprobada": null
+   },
+   {
+    "dato": "16 de noviembre de 2026",
+    "cita": "Con fecha 16 de noviembre de 2026 la Sociedad informó la suscripción de contratos",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
+ }
+}
