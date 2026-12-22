@@ -1,0 +1,17 @@
+{
+ "2026120779310": {
+  "fecha": "2026-12-16",
+  "materia": "Otros",
+  "titulo": "Modificación de la Política de Elección de Directores de Falabella",
+  "resumen": "La matriz Falabella S.A. aprobó una modificación a su Política de Elección de Directores en Filiales, la cual aplica a Plaza S.A. El texto actualizado está disponible en el sitio web y oficinas de Falabella desde el 15 de diciembre de 2026.",
+  "importancia": "Es una modificación normativa sobre la elección de directores en las filiales, sin un impacto financiero directo e inmediato informado para el accionista en este documento.",
+  "cifras": [
+   {
+    "dato": "Aprobación de la modificación: 15 de diciembre de 2026",
+    "cita": "aprobó con fecha 15 de diciembre de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

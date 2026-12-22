@@ -1,0 +1,22 @@
+{
+ "2026120750937": {
+  "fecha": "2026-12-01",
+  "materia": "Otros",
+  "titulo": "Cierre de venta de operación forestal en Argentina",
+  "resumen": "Empresas CMPC S.A. informó el cierre de la venta de su operación forestal en Argentina. La transacción se concretó el 1 de diciembre de 2026 tras haber firmado los contratos el 16 de noviembre de 2026.",
+  "importancia": "La operación tuvo un efecto positivo en los resultados consolidados de la Sociedad de US$7 millones después de impuestos.",
+  "cifras": [
+   {
+    "dato": "Monto de la venta de la operación forestal en Argentina: US$ 170 millones",
+    "cita": "por la suma de US$ 170 millones",
+    "comprobada": null
+   },
+   {
+    "dato": "Efecto positivo en los resultados consolidados después de impuestos: US$ 7 millones",
+    "cita": "efecto positivo en los resultados consolidados de la Sociedad de US$7 millones",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

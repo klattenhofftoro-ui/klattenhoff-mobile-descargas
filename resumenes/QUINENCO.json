@@ -1,0 +1,37 @@
+{
+ "2026120755655": {
+  "fecha": "2026-12-03",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Quiñenco reparte dividendo provisorio de $60 por acción",
+  "resumen": "El Directorio de Quiñenco S.A. acordó distribuir un dividendo provisorio con cargo a las utilidades líquidas del ejercicio 2026. El pago se efectuará el 23 de diciembre de 2026 a los accionistas que figuren inscritos en el Registro de Accionistas a la medianoche del 17 de ese mes. Asimismo, se ofreció la opción de acogerse al régimen legal transitorio y opcional de Impuesto Único y Sustitutivo (IUSIF).",
+  "importancia": "Los accionistas recibirán un pago de $60 por cada acción que posean y tienen la opción de acogerse al régimen IUSIF mediante un formulario antes del 17 de diciembre de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo: $99.765.575.580",
+    "cita": "por un total de $99.765.575.580",
+    "comprobada": null
+   },
+   {
+    "dato": "Pago por acción: $60",
+    "cita": "equivalentes a $60 por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 23 de diciembre de 2026",
+    "cita": "el día 23 de diciembre de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha límite de inscripción de accionistas: 17 de diciembre de 2026",
+    "cita": "a la medianoche del día 17 de ese mes",
+    "comprobada": null
+   },
+   {
+    "dato": "Plazo para la instrucción del régimen IUSIF: 17 de diciembre de 2026 a las 17:00 horas",
+    "cita": "antes de las 17:00 horas del día 17 de diciembre de 2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}
