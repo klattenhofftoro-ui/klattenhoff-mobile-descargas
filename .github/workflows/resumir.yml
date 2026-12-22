@@ -1,0 +1,36 @@
+name: Resumir hechos esenciales
+
+on:
+  schedule:
+    # 9:17, 15:17 y 20:17 en Chile (verano). Fuera de la hora en punto, cuando GitHub se atrasa.
+    - cron: '17 12,18,23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: resumir
+
+jobs:
+  resumir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: sudo apt-get install -y -qq poppler-utils
+      - run: node resumir.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      # También si el paso anterior falló a medias: lo ya resumido no se pierde ni se paga dos veces.
+      - if: always()
+        run: |
+          git add -A resumenes || true
+          if [ -f fallas.json ]; then git add fallas.json; fi
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Resúmenes de hechos esenciales"
+          git push
