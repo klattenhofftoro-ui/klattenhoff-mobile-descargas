@@ -10,5 +10,5 @@ indexados por el folio de la CMF.
 documento oficial es el que publica la CMF.
 
 - Las cifras llevan la cita textual de donde salen. Si la cita no está en el PDF, la cifra se descarta.
-  `comprobada: null` significa que el PDF es una imagen y no se pudo comprobar.
+  `comprobada: null` significa que el texto del PDF no se puede leer (imagen o fuente codificada) y no se pudo comprobar.
 - La clave de Gemini va en el secreto `GEMINI_API_KEY` del repositorio, nunca en el código.
