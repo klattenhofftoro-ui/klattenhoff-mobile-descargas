@@ -1,0 +1,32 @@
+{
+ "2026110740783": {
+  "fecha": "2026-11-25",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Colbún reparte dividendo provisorio",
+  "resumen": "El Directorio de Colbún S.A. acordó en sesión del 24 de noviembre de 2026 distribuir un dividendo provisorio. Este pago se realizará a partir del 11 de diciembre de 2026 a los accionistas inscritos a la medianoche del 4 de diciembre de 2026.",
+  "importancia": "Permite a los accionistas recibir un pago en dinero por acción a partir de la fecha establecida.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo provisorio: US$ 137.000.000",
+    "cita": "US$ 137.000.000",
+    "comprobada": null
+   },
+   {
+    "dato": "Monto por acción: US$ 0,00781",
+    "cita": "US$ 0,00781 por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago: 11 de diciembre de 2026",
+    "cita": "a partir del día 11 de diciembre de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de registro de accionistas: 4 de diciembre de 2026",
+    "cita": "medianoche del día 4 de diciembre de 2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

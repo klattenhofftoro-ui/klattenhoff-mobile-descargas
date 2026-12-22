@@ -1,0 +1,17 @@
+{
+ "2026110733352": {
+  "fecha": "2026-11-20",
+  "materia": "División, fusión o constitución de sociedades",
+  "titulo": "Fusion de filiales Easy Retail y Cencosud Retail",
+  "resumen": "Se aprobo la fusion por incorporacion de Cencosud Retail en Easy Retail, sociedad que absorvera su patrimonio y se disolvera. Ademas, Easy Retail cambiara su razon social a Cencosud Retail S.A. Esta fusion producira efectos a contar del 1 de enero de 2027.",
+  "importancia": "Por tratarse de una fusion entre sociedades filiales, se estima que no tendra efectos significativos en los estados financieros consolidados de la Sociedad.",
+  "cifras": [
+   {
+    "dato": "Fecha en que producira efectos la fusion: 1 de enero de 2027",
+    "cita": "contar del 1 de enero de 2027",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "2026110744231": {
+  "fecha": "2026-11-27",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Viña Concha y Toro reparte dos dividendos provisorios",
+  "resumen": "El Directorio de Viña Concha y Toro S.A. acordó en sesión ordinaria repartir dos dividendos provisorios de $5,00 por acción cada uno, con cargo a las utilidades del ejercicio 2026. El primer dividendo se pagará a partir del 29 de diciembre de 2026 y el segundo a partir del 30 de marzo de 2027.",
+  "importancia": "Los accionistas inscritos recibirán un pago de $5,00 por acción en cada una de las dos fechas de pago establecidas.",
+  "cifras": [
+   {
+    "dato": "Monto del dividendo N°304: $5,00 por acción",
+    "cita": "N°304 de $5,00 (cinco pesos) por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago del dividendo N°304: 29 de diciembre de 2026",
+    "cita": "se pagará a partir del día 29 de diciembre",
+    "comprobada": null
+   },
+   {
+    "dato": "Monto del dividendo N°305: $5,00 por acción",
+    "cita": "N°305 de $5,00 (cinco pesos) por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago del dividendo N°305: 30 de marzo de 2027",
+    "cita": "se pagará a partir del día 30 de marzo de 2027",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

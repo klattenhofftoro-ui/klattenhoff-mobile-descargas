@@ -1,0 +1,27 @@
+{
+ "2026110741069": {
+  "fecha": "2026-11-25",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Reparto de dividendo provisorio",
+  "resumen": "El Directorio de Aguas Andinas S.A. acordó distribuir un dividendo provisorio con cargo a las utilidades del ejercicio 2026. Este beneficio se pagará a los accionistas de manera unánime según lo acordado en sesión ordinaria. El pago será exigible a partir del 11 de diciembre de 2026.",
+  "importancia": "El accionista recibirá un dividendo provisorio de $7,35419 por acción a partir del 11 de diciembre de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto total a distribuir: $45.000.032.390.-",
+    "cita": "la suma de $45.000.032.390.-",
+    "comprobada": null
+   },
+   {
+    "dato": "Dividendo provisorio número 82: 7,35419 por acción",
+    "cita": "de $ 7,35419 por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de exigibilidad del dividendo: 11 de diciembre de 2026",
+    "cita": "partir del 11 de diciembre de 2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}
