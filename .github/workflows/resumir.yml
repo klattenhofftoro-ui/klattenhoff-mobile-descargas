@@ -33,4 +33,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Resúmenes de hechos esenciales"
+          # GitHub a veces rechaza el push por un error interno; sin reintento se pierde la corrida.
+          for espera in 5 20 60 120; do
+            git push && exit 0
+            sleep $espera
+            git pull --rebase || true
+          done
           git push
