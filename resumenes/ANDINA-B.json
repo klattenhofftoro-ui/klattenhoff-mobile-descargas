@@ -23,5 +23,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026120796774": {
+  "fecha": "2026-12-23",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Embotelladora Andina reparte dividendo provisorio",
+  "resumen": "El Directorio de Embotelladora Andina S.A. acordó distribuir un dividendo provisorio con cargo a las utilidades de 2026. Se pagarán $63,0 por acción de la Serie A y $69,3 por acción de la Serie B. El pago se hará efectivo a partir del 25 de febrero de 2027.",
+  "importancia": "Los accionistas recibirán el pago del dividendo provisorio y además tienen la opción de acogerse al régimen tributario IUSIF mediante un procedimiento habilitado.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo provisorio: $62.615.620.261",
+    "cita": "$62.615.620.261",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo por acción de la Serie A: $63,0",
+    "cita": "$63,0 por acción de la Serie A",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo por acción de la Serie B: $69,3",
+    "cita": "$69,3 por acción de la Serie B",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 25 de febrero de 2027",
+    "cita": "25 de febrero de 2027",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de registro de accionistas: 19 de febrero de 2027",
+    "cita": "19 de febrero de 2027",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

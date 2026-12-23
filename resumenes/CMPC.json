@@ -18,5 +18,35 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110723274": {
+  "fecha": "2026-11-16",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "CMPC vende su operación forestal en Argentina",
+  "resumen": "Empresas CMPC acordó la venta de su operación forestal en Argentina a través de la suscripción de un contrato con el empresario José María Larocca. La operación comprende la transferencia de la participación en las sociedades Forestal Bosques del Plata S.A. y de Forestal Timbauva S.A. El anuncio se realizó el 16 de noviembre de 2026.",
+  "importancia": "La transacción tendrá un efecto favorable en la posición financiera de la Sociedad, principalmente mediante el fortalecimiento de su liquidez.",
+  "cifras": [
+   {
+    "dato": "Precio de la transacción: US$170.000.000",
+    "cita": "US$170.000.000",
+    "comprobada": null
+   },
+   {
+    "dato": "Patrimonio forestal cercano a 94 mil hectáreas",
+    "cita": "94 mil hectáreas",
+    "comprobada": null
+   },
+   {
+    "dato": "Superficie productiva aproximada de 65 mil hectáreas",
+    "cita": "65 mil corresponden a superficie productiva",
+    "comprobada": null
+   },
+   {
+    "dato": "Cierre esperado de la transacción: diciembre de 2026",
+    "cita": "dentro del mes de diciembre del presente año",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

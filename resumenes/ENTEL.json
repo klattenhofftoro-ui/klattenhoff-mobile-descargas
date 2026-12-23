@@ -68,5 +68,55 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110722172": {
+  "fecha": "2026-11-13",
+  "materia": "Junta extraordinaria de accionistas, citaciones, acuerdos y proposiciones",
+  "titulo": "Entel acuerda la venta de sus operaciones en Perú",
+  "resumen": "Entel acordó con Millicom la venta de la totalidad de las acciones de sus filiales en Perú. La operación se someterá a la votación de los accionistas en una junta extraordinaria citada para el 30 de noviembre de 2026. Además, se propuso la distribución de un dividendo eventual sujeto a que se concrete la transacción.",
+  "importancia": "Para el accionista, la transacción representa una oportunidad para materializar el valor de la inversión en Perú, fortalecer la posición financiera y eventualmente recibir un dividendo de CLP 2.100 por acción.",
+  "cifras": [
+   {
+    "dato": "Valor de activos o Enterprise Value: US$1.714",
+    "cita": "un monto equivalente a US$1.714",
+    "comprobada": true
+   },
+   {
+    "dato": "Utilidad neta extraordinaria aproximada: CLP 98 mil millones",
+    "cita": "utilidad neta extraordinaria aproximada de CLP 98 mil millones.",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de la Junta Extraordinaria de Accionistas: 30 de noviembre de 2026",
+    "cita": "30 de noviembre de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo eventual por acción: CLP 2.100",
+    "cita": "dividendo eventual de CLP 2.100 (dos mil cien pesos) por acción",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110719765": {
+  "fecha": "2026-11-12",
+  "materia": "Otros",
+  "titulo": "Oferta de compra por filiales en Perú",
+  "resumen": "La empresa ENTEL recibió una oferta no vinculante de Millicom International Cellular S.A. para comprar la totalidad de las acciones de sus filiales Entel Perú S.A. y Americatel Perú S.A. Las negociaciones están avanzadas pero sujetas a autorizaciones y acuerdos definitivos.",
+  "importancia": "Actualmente no es posible definir con certeza los efectos que la transacción tendría en los resultados de ENTEL, ya que no existe certidumbre sobre su materialización.",
+  "cifras": [
+   {
+    "dato": "Fecha de la oferta no vinculante: 29 de junio de 2026",
+    "cita": "recibió, con fecha 29 de junio de 2026, una oferta no vinculante",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha del hecho esencial reservado inicial: 1 de julio de 2026",
+    "cita": "hecho esencial reservado con fecha 1 de julio de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
