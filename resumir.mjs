@@ -34,7 +34,7 @@ const MAX_PDF = 15 * 1024 * 1024;
 const NAVEGADOR = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36';
 
 const INSTRUCCIONES = `Eres analista y lees un hecho esencial que una empresa chilena comunicó a la CMF.
-Resúmelo en español de Chile, para alguien que tiene acciones y no es experto.
+Resúmelo en español de Chile, para alguien que tiene acciones y no es experto. Cuida la ortografía y pon todas las tildes.
 
 - titulo: qué pasó, en menos de 80 caracteres. Concreto: "Reparte dividendo de $25 por acción", no "Comunica hecho esencial".
 - resumen: 2 o 3 frases con lo que se decidió o anunció, quiénes participan y desde cuándo.
