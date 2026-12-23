@@ -1,0 +1,37 @@
+{
+ "2026110726544": {
+  "fecha": "2026-11-17",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "Celulosa Arauco acuerda venta de activos forestales",
+  "resumen": "La filial de Empresas Copec, Celulosa Arauco y Constitución S.A., suscribió un contrato de promesa para vender 445 predios y ceder derechos sobre otros 20 a Forestal Tregualemu SpA. La operación incluye aproximadamente 59.000 hectáreas forestales productivas ubicadas en la Región del Maule. La celebración de los contratos prometidos se encuentra sujeta a un plazo que vence el 8 de enero de 2027.",
+  "importancia": "La operación tendrá un efecto positivo preliminar en los resultados de la filial de aproximadamente US$283.000.000 antes de impuestos.",
+  "cifras": [
+   {
+    "dato": "Superficie forestal productiva involucrada: aproximadamente 59.000 hectáreas",
+    "cita": "59.000 hectáreas forestalmente productivas",
+    "comprobada": null
+   },
+   {
+    "dato": "Precio total de la operación: US$470.000.000",
+    "cita": "US$470.000.000",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha límite para el cumplimiento de plazo: 8 de enero de 2027",
+    "cita": "vence el 8 de enero de 2027",
+    "comprobada": null
+   },
+   {
+    "dato": "Precio del contrato marco para la venta de los predios: US$400.000.000",
+    "cita": "US$400.000.000",
+    "comprobada": null
+   },
+   {
+    "dato": "Efecto positivo estimado en los resultados antes de impuestos: US$283.000.000",
+    "cita": "US$283.000.000",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

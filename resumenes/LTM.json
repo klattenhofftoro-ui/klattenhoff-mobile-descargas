@@ -1,0 +1,37 @@
+{
+ "2026110729681": {
+  "fecha": "2026-11-18",
+  "materia": "Suscripción o renegociación de créditos",
+  "titulo": "LATAM amplía y extiende sus líneas de crédito rotativas a US$1.810 millones",
+  "resumen": "LATAM Airlines Group modificó sus dos contratos de líneas de crédito rotativas suscritos con diversos bancos a través de su sucursal en Florida. Con estos acuerdos, la compañía elevó el financiamiento comprometido total a US$1.810 millones y extendió su plazo de vencimiento hasta noviembre de 2031. Además, se acordaron mejoras en tasas de interés, comisiones y condiciones comerciales para la liberación anticipada de garantías.",
+  "importancia": "La operación asegura un horizonte de liquidez y respaldo financiero de largo plazo para la compañía, manteniendo los fondos totalmente disponibles y sin giros a la fecha.",
+  "cifras": [
+   {
+    "dato": "Monto total disponible en las líneas de crédito: US$1.810 millones",
+    "cita": "un total de Líneas de Crédito Rotativas ascendente a US$1.810 millones",
+    "comprobada": true
+   },
+   {
+    "dato": "Nueva fecha de vencimiento de las líneas: 18 de noviembre de 2031",
+    "cita": "hasta 18 de noviembre de 2031",
+    "comprobada": true
+   },
+   {
+    "dato": "Nuevo monto comprometido en la Línea Rotativa I: US$1.060.000.000",
+    "cita": "aumentar el monto de capital comprometido a US$1.060.000.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto comprometido en la Línea Rotativa II: US$750 millones",
+    "cita": "el monto comprometido bajo la misma asciende a US$750 millones.",
+    "comprobada": true
+   },
+   {
+    "dato": "Opción de incremento adicional en la Línea Rotativa I: hasta US$240 millones",
+    "cita": "Línea de Crédito Rotativa I en hasta US$240 millones adicionales",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
+ }
+}

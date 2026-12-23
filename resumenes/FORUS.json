@@ -1,0 +1,72 @@
+{
+ "2026110730782": {
+  "fecha": "2026-11-19",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Forus S.A. reparte dividendo provisorio de $15,50 por acción",
+  "resumen": "El directorio de Forus S.A. acordó por unanimidad pagar un dividendo provisorio con cargo a las utilidades del ejercicio 2026. Este pago se realizará a razón de $15,50 por acción a partir del 11 de diciembre de 2026 para los accionistas inscritos.",
+  "importancia": "Los accionistas recibirán un pago en dinero por acción y se detallan las modalidades de cobro según el monto.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo: $4.006.269.500.-",
+    "cita": "por la suma de $4.006.269.500.-",
+    "comprobada": null
+   },
+   {
+    "dato": "Dividendo por acción: $15,50.-",
+    "cita": "a razón de $15,50.- por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago: 11 de diciembre de 2026",
+    "cita": "partir del 11 de diciembre de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Número de acciones con derecho: 258.469.000",
+    "cita": "258.469.000.",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha límite de inscripción: 04-12-2026",
+    "cita": "04-12-2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110729316": {
+  "fecha": "2026-11-18",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Forus S.A. reparte dividendo provisorio de $15,50 por acción",
+  "resumen": "El directorio de Forus S.A. acordó pagar un dividendo provisorio con cargo a las utilidades del ejercicio 2026. El monto total a repartir es de $4.006.269.500.-, equivalente a $15,50 por acción en dinero efectivo. El pago se realizará a partir del 11 de diciembre de 2026 a los accionistas inscritos en el Registro.",
+  "importancia": "Los accionistas recibirán un pago en dinero efectivo de $15,50 por cada acción que posean, a partir del 11 de diciembre de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo provisorio: $4.006.269.500.-",
+    "cita": "por la suma de $4.006.269.500.-",
+    "comprobada": null
+   },
+   {
+    "dato": "Monto por acción: $15,50",
+    "cita": "a razón de $15,50.- por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 11 de diciembre de 2026",
+    "cita": "a partir del 11 de diciembre de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Monto límite para modalidad de pago superior: $50.000.000.-",
+    "cita": "superiores a $50.000.000.-",
+    "comprobada": null
+   },
+   {
+    "dato": "Plazo de disposición de vales vista: 30 días hábiles",
+    "cita": "durante 30 días hábiles contados desde el 11 de diciembre de 2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

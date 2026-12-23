@@ -13,5 +13,35 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110725956": {
+  "fecha": "2026-11-17",
+  "materia": "Colocación de valores en mercados internacionales y/o nacionales",
+  "titulo": "Plaza S.A. coloca bonos de la Serie AI por UF 5.000.000",
+  "resumen": "Plaza S.A. informó la colocación en el mercado local de bonos de la Serie AI por una suma total de UF 5.000.000, con cargo a una línea de bonos registrada en 2023. Los fondos recaudados se destinarán a refinanciar pasivos y financiar inversiones de la Sociedad y sus filiales.",
+  "importancia": "Los fondos obtenidos se utilizarán para refinanciar pasivos y financiar inversiones de la Sociedad y sus filiales.",
+  "cifras": [
+   {
+    "dato": "Monto de la línea de bonos: hasta UF 10.000.000",
+    "cita": "monto de hasta UF 10.000.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto de los bonos Serie AI: UF 5.000.000",
+    "cita": "Serie AI, por una suma total de UF 5.000.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Vencimiento de la Serie AI: 25 de octubre de 2051",
+    "cita": "vencimiento el día 25 de octubre de 2051",
+    "comprobada": true
+   },
+   {
+    "dato": "Tasa de colocación en UF: 3,47 % anual",
+    "cita": "tasa de colocación en UF + 3,47 % anual.",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
