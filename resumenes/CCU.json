@@ -1,0 +1,32 @@
+{
+ "2026110703453": {
+  "fecha": "2026-11-03",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "CCU reparte un dividendo provisorio de $66,87 por acción",
+  "resumen": "La compañía Cervecerías Unidas S.A. acordó en sesión ordinaria de directorio repartir un dividendo provisorio con cargo a las utilidades del ejercicio. El monto total a repartir asciende a $24.708.657.051 y el pago se hará a contar del 26 de noviembre de 2026.",
+  "importancia": "Los accionistas inscritos a la medianoche del quinto día hábil anterior a la fecha de pago recibirán $66,87 por acción.",
+  "cifras": [
+   {
+    "dato": "Dividendo provisorio por acción: $66,87",
+    "cita": "Dividendo Provisorio N° 273 de $ 66,87 por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Monto total a repartir: $24.708.657.051",
+    "cita": "$24.708.657.051",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de inicio del pago: 26 de noviembre de 2026",
+    "cita": "a contar del día 26 de noviembre de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha límite para tener acciones con derecho a dividendo: 20 de noviembre de 2026",
+    "cita": "el día 20 de noviembre de 2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

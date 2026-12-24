@@ -13,5 +13,50 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110716071": {
+  "fecha": "2026-11-10",
+  "materia": "Otros",
+  "titulo": "Ajuste de proyecto y menor valorización de inversión",
+  "resumen": "El Directorio de Salfacorp conoció el avance de la ejecución del Contrato EPC Concentradora Centinela por parte de su filial Empresa de Montajes Industriales Salfa S.A. en el Consorcio. El proyecto presenta un avance aproximado de 93% y se encuentra en fase final. Debido a exigencias técnicas y mayores costos, el Consorcio ajustó su proyección de resultado y la Sociedad reconocerá una menor valorización de su inversión.",
+  "importancia": "La menor valorización de la inversión impactará los resultados de la Sociedad y se reflejará en los estados financieros de septiembre de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto actualizado del contrato: $1.591.513 millones",
+    "cita": "$1.591.513 millones",
+    "comprobada": null
+   },
+   {
+    "dato": "Avance aproximado del proyecto: 93%",
+    "cita": "93%",
+    "comprobada": null
+   },
+   {
+    "dato": "Menor valorización de la inversión en el Consorcio: $29.700 millones",
+    "cita": "$29.700 millones",
+    "comprobada": null
+   },
+   {
+    "dato": "Publicación de estados financieros de septiembre de 2026: 17 de noviembre de 2026",
+    "cita": "17 de noviembre de 2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110702307": {
+  "fecha": "2026-11-03",
+  "materia": "Cambios en la administración",
+  "titulo": "Renuncia de director Fernando Zúñiga",
+  "resumen": "Salfacorp S.A. informó la renuncia de don Fernando Zúñiga Ziliani al cargo de director de la Sociedad. La dimisión se presentó por razones estrictamente personales y rige a contar del 2 de noviembre de 2026.",
+  "importancia": "Es la salida de un integrante del directorio por motivos personales, sin un efecto financiero directo anunciado para los accionistas.",
+  "cifras": [
+   {
+    "dato": "Fecha de renuncia del director: 2 de noviembre de 2026",
+    "cita": "ayer 2 de noviembre de 2026 presentó su renuncia",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

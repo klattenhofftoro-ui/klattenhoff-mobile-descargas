@@ -1,0 +1,22 @@
+{
+ "2026110703591": {
+  "fecha": "2026-11-03",
+  "materia": "Otros",
+  "titulo": "CAP capitaliza deuda de Compañía Siderúrgica Huachipato",
+  "resumen": "Con fecha 2 de noviembre de 2026, CAP S.A. suscribió acciones de su filial Compañía Siderúrgica Huachipato S.A. (CSH) mediante la capitalización de créditos que mantenía en su contra. Esta operación busca mejorar la posición financiera de CSH, reforzar su patrimonio y reducir sus gastos financieros.",
+  "importancia": "La operación tiene un efecto neutro en los resultados de CAP S.A. y no significará desembolsos de caja para la empresa.",
+  "cifras": [
+   {
+    "dato": "Monto de las acciones suscritas: US$325.934.904",
+    "cita": "US$325.934.904, las que se emitieron",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de suscripción de las acciones: 2 de noviembre de 2026",
+    "cita": "fecha 2 de noviembre de 2026, la Compañía suscribió",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

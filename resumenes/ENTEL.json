@@ -118,5 +118,20 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110722278": {
+  "fecha": "2026-11-13",
+  "materia": "Otros",
+  "titulo": "Rectificación sobre el valor de venta de Entel Perú",
+  "resumen": "Empresa Nacional de Telecomunicaciones S.A. rectificó el hecho esencial informado el 13 de noviembre de 2026 sobre la venta de Entel Perú S.A. y Americatel Perú S.A. a Millicom LIH, S.A. Se aclaró que el monto correcto del Valor Activos o Enterprise Value de la transacción es de US$1.714 millones y no US$1.714 como se indicó inicialmente.",
+  "importancia": "Se corrige un error en la cifra de la transacción de venta de las filiales en Perú, precisando que el valor es de US$1.714 millones.",
+  "cifras": [
+   {
+    "dato": "Valor de la transacción o Enterprise Value: US$1.714 millones",
+    "cita": "US$1.714 millones",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

@@ -23,5 +23,30 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110704791": {
+  "fecha": "2026-11-04",
+  "materia": "Otros",
+  "titulo": "Rescate anticipado parcial de los Bonos Serie AA",
+  "resumen": "Aguas Andinas S.A. informó que realizará el rescate anticipado parcial de los Bonos Serie AA, correspondientes al 60 por ciento de los bonos en circulación. El proceso se efectuará a través del Banco de Chile mediante un sorteo en la Notaría de Santiago de don Luis Alberto Maldonado Concha.",
+  "importancia": "Este proceso es un trámite financiero de los bonos de la sociedad y no representa un pago directo de dividendos ni tiene un efecto directo sobre las acciones comunes de la compañía.",
+  "cifras": [
+   {
+    "dato": "Capital nominal de los bonos a rescatar: UF 1.200.000",
+    "cita": "capital nominal de UF 1.200.000",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha del sorteo: 25 de noviembre de 2026",
+    "cita": "el día 25 de noviembre de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago del rescate: 28 de diciembre de 2026",
+    "cita": "el día 28 de diciembre de 2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
