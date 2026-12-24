@@ -133,5 +133,30 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026110702102": {
+  "fecha": "2026-11-02",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Entel reparte un dividendo provisorio de $115 por acción",
+  "resumen": "En sesión de directorio, Entel acordó distribuir un dividendo provisorio con cargo a las utilidades del ejercicio 2026. El pago se efectuará a contar del 2 de diciembre de 2026 para los accionistas inscritos en el registro correspondiente. Además, se habilitó un procedimiento opcional para acceder al régimen legal ISIF.",
+  "importancia": "El accionista recibirá un dividendo de $115 por acción y podrá optar por el régimen de Impuesto Sustitutivo de los Impuestos Finales (ISIF) mediante un procedimiento especial.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo provisorio: $34.731.967.995",
+    "cita": "$34.731.967.995",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo por acción: $115",
+    "cita": "$115 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 2 de diciembre de 2026",
+    "cita": "2 de diciembre de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

@@ -1,0 +1,37 @@
+{
+ "2026100691789": {
+  "fecha": "2026-10-29",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Enel Américas pagará dividendo provisorio de US$ 0,00138 por acción",
+  "resumen": "El directorio de Enel Américas acordó distribuir un dividendo provisorio equivalente a US$ 0,001382998147209 por acción, correspondiente al 15% de las utilidades líquidas acumuladas a septiembre de 2026. El pago se realizará en pesos chilenos el 22 de enero de 2027 a quienes figuren como accionistas al 16 de enero de 2027. Asimismo, la administración habilitará la opción para acoger este dividendo al régimen tributario sustitutivo IUSIF a partir del 30 de noviembre de 2026.",
+  "importancia": "Los accionistas con derecho recibirán un pago en dinero por acción el 22 de enero de 2027 y podrán optar por un régimen tributario especial para este dividendo.",
+  "cifras": [
+   {
+    "dato": "Monto exacto del dividendo por acción: US$ 0,001382998147209",
+    "cita": "el monto exacto a pagar por acción es la suma de US$ 0,001382998147209",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto total del dividendo: US$ 135.311.514",
+    "cita": "2.03 Monto del dividendo : US$ 135.311.514",
+    "comprobada": true
+   },
+   {
+    "dato": "Porcentaje de utilidades líquidas a repartir: 15%",
+    "cita": "Dicho monto corresponde a un 15% de las utilidades líquidas de la Sociedad",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha límite para tener derecho al dividendo: 16 de enero de 2027",
+    "cita": "3.02 Fecha límite : 16/01/2027 (DD MM AA)",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 22 de enero de 2027",
+    "cita": "5.03 Fecha de pago : 22/01/2027 (DD MM AA)",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
+ }
+}

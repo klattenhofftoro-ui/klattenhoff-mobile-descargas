@@ -48,5 +48,25 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026100694776": {
+  "fecha": "2026-10-30",
+  "materia": "Cambios en la administración",
+  "titulo": "Gerente general Francisco Ruiz-Tagle dejará su cargo en abril de 2025",
+  "resumen": "El gerente general de Empresas CMPC, Francisco Ruiz-Tagle Edwards, comunicó su decisión de dejar la gerencia general de la sociedad. Se acordó que se mantendrá plenamente en sus funciones hasta el 30 de abril de 2025, liderando la estrategia y apoyando la transición. En tanto, el directorio conformó un comité especial de directores para buscar a su sucesor, quien será informado una vez designado.",
+  "importancia": "Implica un cambio programado en el liderazgo ejecutivo de la compañía a contar de mayo de 2025, cuyo nuevo titular será resuelto por el directorio.",
+  "cifras": [
+   {
+    "dato": "Término de funciones del gerente general: 30 de abril de 2025",
+    "cita": "continuará en ese rol hasta el 30 de abril de 2025",
+    "comprobada": null
+   },
+   {
+    "dato": "Inicio de funciones en el cargo: agosto de 2018",
+    "cita": "ha desempeñado el cargo desde agosto de 2018",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }

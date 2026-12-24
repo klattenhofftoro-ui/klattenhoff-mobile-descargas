@@ -1,0 +1,27 @@
+{
+ "2026110701671": {
+  "fecha": "2026-11-02",
+  "materia": "Otros",
+  "titulo": "ILC suscribió acciones de Red Salud y aportó Vida Cámara",
+  "resumen": "Inversiones la Construcción S.A. (ILC) suscribió la totalidad de 399.055.459 acciones nuevas de Empresas Red Salud S.A. por un monto de $37.468.600.009. ILC pagó estas acciones mediante el aporte en dominio de 6.072.174.931 acciones de Compañía de Seguros de Vida Cámara S.A. Como consecuencia, Vida Cámara pasó a ser filial de Red Salud.",
+  "importancia": "Vida Cámara pasó a ser filial de Red Salud, manteniendo ILC el control indirecto de Vida Cámara a través de Red Salud.",
+  "cifras": [
+   {
+    "dato": "Número de acciones suscritas en Red Salud: 399.055.459",
+    "cita": "los 399.055.459 nuevas acciones emitidas por Empresas Red Salud S.A.",
+    "comprobada": null
+   },
+   {
+    "dato": "Monto total de la suscripción: $37.468.600.009",
+    "cita": "por un monto total de $37.468.600.009.",
+    "comprobada": null
+   },
+   {
+    "dato": "Número de acciones aportadas de Vida Cámara: 6.072.174.931",
+    "cita": "de la totalidad de las 6.072.174.931 acciones de Compañía de Seguros de Vida Cámara S.A.",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "2026100689118": {
+  "fecha": "2026-10-28",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Enel Chile pagará dividendo provisorio de USD 0,00084 por acción",
+  "resumen": "El directorio de Enel Chile acordó distribuir un dividendo provisorio de USD 0,000844773794581 por acción, correspondiente al 15% de las utilidades líquidas al 30 de septiembre de 2026. Tendrán derecho los accionistas inscritos al 16 de enero de 2027, y el pago se realizará el 22 de enero de 2027 en pesos chilenos según el tipo de cambio oficial. Asimismo, la administración habilitará la opción para que los accionistas puedan acogerse al régimen tributario sustitutivo IUSIF a partir del 30 de noviembre de 2026.",
+  "importancia": "Los accionistas inscritos recibirán un pago en dinero en moneda nacional por cada acción que posean y podrán optar voluntariamente por el régimen tributario IUSIF.",
+  "cifras": [
+   {
+    "dato": "Dividendo provisorio por acción: USD 0,000844773794581",
+    "cita": "dividendo provisorio ascendente a USD 0,000844773794581 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto total a repartir: USD 58.430.095",
+    "cita": "Monto del dividendo : $58.430.095",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha límite con derecho a dividendo: 16 de enero de 2027",
+    "cita": "Fecha límite : 16.01.2027",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 22 de enero de 2027",
+    "cita": "se pagará el día 22 de enero de 2027",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha del tipo de cambio aplicable: 15 de enero de 2027",
+    "cita": "publicado en el Diario Oficial el día 15 de enero de 2027",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
+ }
+}
