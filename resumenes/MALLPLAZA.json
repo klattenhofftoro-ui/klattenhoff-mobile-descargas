@@ -43,5 +43,25 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026100642205": {
+  "fecha": "2026-10-01",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "Mallplaza adquiere ocho centros comerciales en Colombia",
+  "resumen": "Mallplaza informó que su Fondo de Capital Privado completó la adquisición de la totalidad de los derechos de Pactia tras obtener la aprobación de la Superintendencia de Industria y Comercio de Colombia. Con esta operación, concretada el 30 de septiembre de 2026, la sociedad tomó el control y administración de ocho centros comerciales operados bajo la marca Gran Plaza.",
+  "importancia": "La incorporación de estos activos suma aproximadamente 180.000 metros cuadrados arrendables a los controlados por la sociedad, aunque el impacto contable final en los resultados consolidados se reflejará en los próximos estados financieros.",
+  "cifras": [
+   {
+    "dato": "Superficie arrendable incorporada: aproximadamente 180.000 metros cuadrados",
+    "cita": "suma una superficie de aproximadamente 180.000 metros cuadrados arrendables",
+    "comprobada": true
+   },
+   {
+    "dato": "Precio base de la transacción: COP1.177.806.418.253 (aproximadamente US$ 354 millones)",
+    "cita": "COP1.177.806.418.253, lo que equivale aproximadamente a US$ 354 millones",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

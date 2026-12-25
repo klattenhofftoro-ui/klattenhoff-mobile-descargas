@@ -1,0 +1,22 @@
+{
+ "2026100683900": {
+  "fecha": "2026-10-26",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Cencosud Shopping reparte dividendo provisorio de $40 por acción",
+  "resumen": "El Directorio de Cencosud Shopping S.A. acordó distribuir un dividendo provisorio con cargo a las utilidades del ejercicio 2026. Este beneficio se pagará a los accionistas a contar del 18 de noviembre del presente año a través de Servicios Corporativos SerCor S.A.",
+  "importancia": "Los accionistas recibirán un pago en dinero por acción a partir de la fecha establecida.",
+  "cifras": [
+   {
+    "dato": "Monto del dividendo provisorio por acción: $40",
+    "cita": "$40.- (cuarenta pesos) por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 18 de noviembre",
+    "cita": "día 18 de noviembre del presente año",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

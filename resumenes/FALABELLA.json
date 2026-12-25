@@ -7,5 +7,40 @@
   "importancia": "Es una modificación a la política interna de gobierno corporativo sin un impacto financiero directo e inmediato informado para el accionista común.",
   "cifras": [],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026090640896": {
+  "fecha": "2026-09-30",
+  "materia": "Suscripción o renovación de contratos",
+  "titulo": "Falabella y Plaza suscriben memorandos para negocios conjuntos",
+  "resumen": "Falabella y su filial Plaza suscribieron dos memorandos de entendimiento para negociar un acuerdo en Chile sobre activos inmobiliarios y otro en Perú para un centro comercial. Las negociaciones podrían extenderse hasta 120 días. El directorio aprobó la operación el 29 de septiembre de 2026.",
+  "importancia": "Los efectos financieros aún no pueden determinarse mientras no se establezca la estructura de financiamiento y el diseño definitivo de los proyectos.",
+  "cifras": [
+   {
+    "dato": "Valorización de los activos de la Sociedad JV en Chile: UF 4.857.500",
+    "cita": "UF 4.857.500 (aproximadamente US$200 millones)",
+    "comprobada": true
+   },
+   {
+    "dato": "Valorización aproximada de los activos en Chile: US$200 millones",
+    "cita": "UF 4.857.500 (aproximadamente US$200 millones)",
+    "comprobada": true
+   },
+   {
+    "dato": "Participación de Plaza en la sociedad JV en Chile: Al menos 51%",
+    "cita": "una participación de al menos 51%",
+    "comprobada": true
+   },
+   {
+    "dato": "Plazo de negociación de los acuerdos marco: Hasta 120 días",
+    "cita": "extenderse hasta 120 días",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de la sesión ordinaria del directorio que autorizó la operación: 29 de septiembre de 2026",
+    "cita": "29 de septiembre de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

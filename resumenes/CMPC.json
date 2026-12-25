@@ -68,5 +68,25 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026100676862": {
+  "fecha": "2026-10-21",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "CMPC vende predios y activos forestales por USD 365.500.000",
+  "resumen": "La filial Forestal Mininco suscribió un contrato con Bosques San Pedro SpA para vender predios y activos forestales en la Región del Maule. La transacción comprende aproximadamente 60.000 hectáreas de plantaciones de pino radiata e incluye un contrato de suministro de madera de largo plazo. El pago se realizará al cierre y a medida que se inscriban los inmuebles a nombre del comprador.",
+  "importancia": "La transacción tendrá un efecto positivo en los resultados de la Sociedad entre el último trimestre de 2026 y el primer trimestre de 2027.",
+  "cifras": [
+   {
+    "dato": "Superficie de predios y activos forestales vendidos: 60.000 hectáreas",
+    "cita": "60.000 hectáreas, principalmente de plantaciones productivas de pino radiata",
+    "comprobada": null
+   },
+   {
+    "dato": "Precio de la transacción: USD 365.500.000",
+    "cita": "USD$365.500.000 (trescientos sesenta y cinco millones quinientos mil dólares",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
