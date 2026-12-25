@@ -1,0 +1,32 @@
+{
+ "2026090640865": {
+  "fecha": "2026-09-30",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "Parque Arauco compra el 100% de Mall Paseo Quilín",
+  "resumen": "Parque Arauco S.A. suscribió el contrato de compraventa para adquirir el 100% de las acciones de Inmobiliaria Paseo Quilín S.A. e Invercom S.A., convirtiéndose en dueña de los inmuebles y filiales del centro comercial Mall Paseo Quilín. El acuerdo se concreta tras un acuerdo previo informado el 20 de mayo de 2026.",
+  "importancia": "A esta fecha no es posible determinar los efectos financieros que esta materia tendrá para Parque Arauco S.A.",
+  "cifras": [
+   {
+    "dato": "Precio de las acciones: UF 1.917.875",
+    "cita": "UF 1.917.875",
+    "comprobada": true
+   },
+   {
+    "dato": "Pago inicial al cierre: 60%",
+    "cita": "el 60% del precio fue pagado en esta fecha, al momento del cierre",
+    "comprobada": true
+   },
+   {
+    "dato": "Pago restante: 40%",
+    "cita": "el 40% restante será pagado el 31 de marzo de 2027",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del saldo: 31 de marzo de 2027",
+    "cita": "31 de marzo de 2027",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

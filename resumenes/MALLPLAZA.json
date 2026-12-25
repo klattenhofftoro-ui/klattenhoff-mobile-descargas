@@ -63,5 +63,35 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026090640892": {
+  "fecha": "2026-09-30",
+  "materia": "Suscripción o renovación de contratos",
+  "titulo": "Mallplaza negocia acuerdos para activos en Perú y Chile",
+  "resumen": "Plaza S.A. suscribió dos memorandos de entendimiento con su matriz Falabella para negociar acuerdos vinculantes. El primero busca el ingreso a una sociedad en Perú para desarrollar un centro comercial en San Isidro, Lima. El segundo establece las bases para desarrollar conjuntamente activos inmobiliarios en Chile a través de una nueva sociedad.",
+  "importancia": "Actualmente no es posible determinar los efectos financieros de estas transacciones para la Sociedad.",
+  "cifras": [
+   {
+    "dato": "Superficie arrendable bruta en Chile de aproximadamente 140.000 metros cuadrados",
+    "cita": "aproximadamente 140.000 metros cuadrados",
+    "comprobada": true
+   },
+   {
+    "dato": "Valorización de los activos inmobiliarios en Chile de UF 4.857.500",
+    "cita": "UF 4.857.500",
+    "comprobada": true
+   },
+   {
+    "dato": "Valor aproximado en dólares de los activos en Chile de US$200 millones",
+    "cita": "US$200 millones",
+    "comprobada": true
+   },
+   {
+    "dato": "Plazo de negociación de hasta 120 días calendario",
+    "cita": "120 días calendario",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

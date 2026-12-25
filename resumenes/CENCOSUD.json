@@ -22,5 +22,35 @@
   "importancia": "Se trata de un trámite de reordenamiento interno entre filiales que no tendrá efectos significativos en los estados financieros consolidados de la empresa.",
   "cifras": [],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026090627294": {
+  "fecha": "2026-09-25",
+  "materia": "Otros",
+  "titulo": "Actualizan política de operaciones habituales de Cencosud S.A.",
+  "resumen": "El Directorio de Cencosud S.A. aprobó una actualización a la Política de Operaciones Habituales de la compañía para cumplir con la normativa vigente. La medida regula las operaciones con partes relacionadas y entra en vigencia el 1 de octubre de 2026. Esta normativa se encuentra a disposición de los accionistas en las oficinas de la Sociedad y en su sitio web.",
+  "importancia": "Se trata de la actualización de una política corporativa interna para normar operaciones con partes relacionadas, sin que se informe un efecto financiero directo o reparto de dividendos para los accionistas.",
+  "cifras": [
+   {
+    "dato": "Entrada en vigencia de la política: 1 de octubre de 2026",
+    "cita": "1 de octubre de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Límite del monto máximo general para Cencosud: 0,5% de los ingresos consolidados del ejercicio anterior",
+    "cita": "0,5% de los ingresos consolidados de Cencosud del ejercicio anterior",
+    "comprobada": true
+   },
+   {
+    "dato": "Límite de monto máximo general para filiales o coligadas: 10% del activo de la entidad respectiva",
+    "cita": "10% del activo de la Filial o Coligada respectiva",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto máximo general para el bloque C: UF 40.000",
+    "cita": "UF 40.000",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

@@ -42,5 +42,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026090637280": {
+  "fecha": "2026-09-29",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Falabella repartirá dividendo provisorio de $46 por acción",
+  "resumen": "En sesión de directorio de Falabella S.A., se aprobó el reparto de un dividendo provisorio con cargo a las utilidades del ejercicio 2026. El pago se efectuará el 22 de octubre de 2026 a los accionistas inscritos hasta el 16 de octubre de 2026.",
+  "importancia": "Los accionistas recibirán un pago en dinero de $46 por cada acción que posean, siempre que estén inscritos en el registro en la fecha establecida.",
+  "cifras": [
+   {
+    "dato": "Monto del dividendo: $46 por acción",
+    "cita": "$46 (cuarenta y seis pesos) por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 22 de octubre de 2026",
+    "cita": "22 de octubre de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha límite de inscripción en el Registro de Accionistas: 16 de octubre de 2026",
+    "cita": "16 de octubre de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto total del dividendo: $115.406.852.934",
+    "cita": "$115.406.852.934",
+    "comprobada": true
+   },
+   {
+    "dato": "Número de acciones: 2.508.844.629",
+    "cita": "2.508.844.629",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

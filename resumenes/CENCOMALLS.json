@@ -18,5 +18,25 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026090632984": {
+  "fecha": "2026-09-28",
+  "materia": "Otros",
+  "titulo": "Actualización de la política de operaciones habituales de Cenco Malls",
+  "resumen": "El Directorio de Cencosud Shopping S.A. aprobó una actualización a su Política de Operaciones Habituales con partes relacionadas. Esta normativa regula las transacciones ordinarias de la empresa y entra en vigencia el 1 de octubre de 2026. La medida busca asegurar que estas operaciones se ajusten a condiciones de mercado y contribuyan al interés social.",
+  "importancia": "La aprobación de esta política interna no produce un efecto relevante en la situación económica, financiera o jurídica de la sociedad.",
+  "cifras": [
+   {
+    "dato": "Entrada en vigencia de la política: 1 de octubre de 2026",
+    "cita": "1 de octubre de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Límite máximo general para el Bloque C: UF 40.000",
+    "cita": "UF 40.000.-",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
