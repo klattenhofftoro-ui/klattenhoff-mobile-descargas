@@ -1,0 +1,22 @@
+{
+ "2026080553406": {
+  "fecha": "2026-08-25",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "Engie vende Puerto Andino a filial de Puerto Ventanas",
+  "resumen": "Engie Energía Chile S.A. suscribió un contrato de compraventa con Logística Portuaria Andes SpA para transferir los activos de Puerto Andino y su concesión marítima. La transacción se realizó tras cumplirse las condiciones suspensivas e incluye un primer pago recibido por parte del comprador.",
+  "importancia": "La transacción generará un impacto positivo en los resultados de la sociedad debido a que los activos vendidos se encontraban con valor libro de cero.",
+  "cifras": [
+   {
+    "dato": "Primer pago recibido por la venta: US$38.030.000",
+    "cita": "un primer pago de US$38.030.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha del primer pago: 20 de julio de 2026",
+    "cita": "con fecha 20 de julio de 2026 LPA enteró a la Sociedad un primer pago",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

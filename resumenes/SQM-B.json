@@ -1,0 +1,27 @@
+{
+ "2026080552640": {
+  "fecha": "2026-08-25",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "SQM repartirá un dividendo provisorio de US$ 1,43501 por acción",
+  "resumen": "El directorio de Sociedad Química y Minera de Chile S.A. acordó pagar un dividendo provisorio con cargo a las utilidades del ejercicio 2026. Este beneficio se pagará en pesos chilenos según el valor del Dólar Observado y se entregará a los accionistas a partir del 11 de septiembre de 2026.",
+  "importancia": "Los accionistas inscritos en el registro el quinto día hábil anterior al reparto recibirán el pago correspondiente a partir de las 9:00 horas del día fijado.",
+  "cifras": [
+   {
+    "dato": "Dividendo provisorio por acción: US$ 1,43501",
+    "cita": "US$ 1,43501 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de publicación del Dólar Observado: 4 de septiembre de 2026",
+    "cita": "4 de septiembre de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Inicio del pago del dividendo: 11 de septiembre de 2026",
+    "cita": "11 de septiembre de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ }
+}

@@ -83,5 +83,35 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026080515780": {
+  "fecha": "2026-08-06",
+  "materia": "Colocación de valores en mercados internacionales y/o nacionales",
+  "titulo": "Embotelladora Andina coloca Bonos Serie J",
+  "resumen": "Embotelladora Andina S.A. informó la colocación en el mercado local de bonos desmaterializados y al portador de la Serie J el 6 de agosto de 2026. La emisión se realizó por una suma total de 2.500.000 Unidades de Fomento, con una tasa de interés de 2,95%. Los fondos se destinarán a refinanciar pasivos, inversiones, fines corporativos y proyectos verdes.",
+  "importancia": "La colocación de bonos busca financiar proyectos corporativos y refinanciar pasivos, lo que impacta en la estructura financiera de la sociedad.",
+  "cifras": [
+   {
+    "dato": "Monto total de colocación de los Bonos Serie J: 2.500.000 Unidades de Fomento",
+    "cita": "2.500.000 Unidades de Fomento",
+    "comprobada": true
+   },
+   {
+    "dato": "Tasa de interés de los Bonos Serie J: 2,95%",
+    "cita": "tasa de interés de 2,95%",
+    "comprobada": true
+   },
+   {
+    "dato": "Tasa anual de carátula de los Bonos Serie J: 3,10%",
+    "cita": "tasa anual de carátula de 3,10%",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de vencimiento de los Bonos Serie J: 30 de septiembre de 2030",
+    "cita": "vencimiento al 30 de septiembre de 2030",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

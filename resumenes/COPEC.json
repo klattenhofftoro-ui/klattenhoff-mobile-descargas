@@ -53,5 +53,30 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026080525927": {
+  "fecha": "2026-08-11",
+  "materia": "Otros",
+  "titulo": "Empresas Copec aportará capital a su filial Arauco",
+  "resumen": "El Directorio de Empresas Copec acordó aprobar un contrato de compromiso de aporte de capital (ESA) con su filial Celulosa Arauco y Constitución S.A. El acuerdo contempla un monto de hasta US$450 millones que estará vigente desde el 1 de enero de 2027 hasta el 31 de diciembre de 2028. Además, Arauco pagará una comisión de disponibilidad anual del 0,3% sobre el saldo no desembolsado.",
+  "importancia": "La celebración del ESA no implicará un desembolso inmediato para Empresas Copec.",
+  "cifras": [
+   {
+    "dato": "Monto de hasta US$450 millones",
+    "cita": "hasta US$450 millones",
+    "comprobada": null
+   },
+   {
+    "dato": "Vigencia desde el 1 de enero de 2027 hasta el 31 de diciembre de 2028",
+    "cita": "desde el 1 de enero de 2027 hasta el 31 de diciembre de 2028",
+    "comprobada": null
+   },
+   {
+    "dato": "Comisión de disponibilidad del 0,3% anual",
+    "cita": "una comisión de disponibilidad ascendente a 0,3% anual",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
