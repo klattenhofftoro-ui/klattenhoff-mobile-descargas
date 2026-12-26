@@ -18,5 +18,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026070476914": {
+  "fecha": "2026-07-23",
+  "materia": "Otros",
+  "titulo": "Impacto de eventos climáticos restará hasta US$30M al EBITDA de filial CMP",
+  "resumen": "La filial de CAP, Compañía Minera del Pacífico (CMP), informó que recientes eventos climáticos obligaron a suspender temporalmente sus faenas en los valles del Huasco y Elqui, mientras que el Valle de Copiapó opera con normalidad. Frente a esta situación, el directorio de la filial ratificó un plan de acción para reparar vías férreas y limpiar faenas, además de activar los seguros correspondientes. Se proyecta que las operaciones tarden entre dos y seis semanas en recuperarse, lo que implicará una baja en la producción de unas 700.000 toneladas.",
+  "importancia": "Los eventos afectarán negativamente los resultados financieros de la compañía, provocando un impacto estimado de entre US$25 y US$30 millones en su EBITDA.",
+  "cifras": [
+   {
+    "dato": "Menor volumen de producción estimado: aproximadamente 700.000 toneladas",
+    "cita": "un menor volumen de producción de aproximadamente 700.000 toneladas",
+    "comprobada": true
+   },
+   {
+    "dato": "Impacto financiero estimado en el EBITDA: entre US$25 y US$30 millones",
+    "cita": "impacto financiero en el EBITDA en un rango de aproximadamente entre US$25 y US$30 millones.",
+    "comprobada": true
+   },
+   {
+    "dato": "Plazo estimado para reiniciar producción en Valle del Huasco: aproximadamente dos semanas",
+    "cita": "la producción podrá reiniciarse dentro de aproximadamente dos semanas",
+    "comprobada": true
+   },
+   {
+    "dato": "Duración de reparaciones en vía férrea del Huasco: aproximadamente cuatro semanas",
+    "cita": "trabajos de reparación que se extenderían por aproximadamente cuatro semanas",
+    "comprobada": true
+   },
+   {
+    "dato": "Plazo estimado de recuperación operacional en Valle del Elqui: aproximadamente seis semanas",
+    "cita": "su recuperación operacional se produzca dentro de aproximadamente seis semanas",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }

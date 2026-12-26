@@ -68,5 +68,70 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026070496235": {
+  "fecha": "2026-07-29",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "Enel Américas inicia oferta de recompra de acciones a $93,36 cada una",
+  "resumen": "El Directorio de Enel Américas S.A. acordó dar inicio al programa de adquisición de acciones de propia emisión a través de una oferta pública en la Bolsa de Comercio de Santiago. La operación busca adquirir hasta el 5% del capital de la compañía a un valor definido por acción. El proceso comenzará a regir el 31 de julio de 2026 con una vigencia inicial de 30 días.",
+  "importancia": "Los accionistas tendrán la opción de vender sus acciones a la empresa al precio establecido de $93,36 entre el 31 de julio y el 29 de agosto de 2026.",
+  "cifras": [
+   {
+    "dato": "Precio ofrecido por acción: $93,36",
+    "cita": "a un precio por acción de $93,36.",
+    "comprobada": true
+   },
+   {
+    "dato": "Porcentaje de acciones a recomprar: 5% del capital social",
+    "cita": "por un 5% de las acciones suscritas y pagadas",
+    "comprobada": true
+   },
+   {
+    "dato": "Cantidad máxima de acciones a adquirir: 5.149.434.697 acciones",
+    "cita": "(esto es, por 5.149.434.697 acciones),",
+    "comprobada": true
+   },
+   {
+    "dato": "Inicio de la oferta pública: 31 de julio de 2026",
+    "cita": "con efecto a contar del día 31 de julio de 2026.",
+    "comprobada": true
+   },
+   {
+    "dato": "Término del período inicial de la oferta: 29 de agosto de 2026",
+    "cita": "y el día 29 de agosto de 2026.",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
+ },
+ "2026070478970": {
+  "fecha": "2026-07-23",
+  "materia": "Otros",
+  "titulo": "Enel Américas aprueba programa de recompra de hasta el 5% de sus acciones",
+  "resumen": "En Junta Extraordinaria de Accionistas, Enel Américas acordó la creación y ejecución de un programa para adquirir hasta el 5% de sus propias acciones suscritas y pagadas. El plan tendrá una vigencia de 90 días corridos a contar desde la junta y facultó al Directorio para fijar y modificar el precio de compra. El objetivo de la medida es optimizar la estructura de capital y elevar el retorno por acción de los accionistas.",
+  "importancia": "La compañía saldrá a comprar acciones propias en el mercado con el propósito de optimizar su capital y mejorar el retorno por acción a los accionistas.",
+  "cifras": [
+   {
+    "dato": "Porcentaje máximo de acciones a adquirir: hasta un 5%",
+    "cita": "hasta un 5% de las acciones suscritas y pagadas de la Compañía",
+    "comprobada": true
+   },
+   {
+    "dato": "Duración del programa: 90 días corridos",
+    "cita": "Duración del Programa: 90 días corridos a contar de la fecha de la Junta",
+    "comprobada": true
+   },
+   {
+    "dato": "Premio adicional sobre el precio base: hasta un 15%",
+    "cita": "más un premio de hasta un 15%",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de referencia para el cálculo del precio base: 17 de junio de 2026",
+    "cita": "anteriores al día 17 de junio de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }

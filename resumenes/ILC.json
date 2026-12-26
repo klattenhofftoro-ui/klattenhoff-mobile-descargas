@@ -48,5 +48,25 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026070487689": {
+  "fecha": "2026-07-27",
+  "materia": "Otros",
+  "titulo": "ILC planea traspasar el 99,99% de Vida Cámara a su filial Red Salud",
+  "resumen": "Inversiones La Construcción acordó solicitar a su filial Empresas Red Salud que cite a junta de accionistas para evaluar un aumento de capital. Dicha operación se pagará aportando la totalidad de las acciones que la sociedad posee en Vida Cámara. El proceso se formalizará una vez que la Comisión para el Mercado Financiero autorice el traspaso de las acciones.",
+  "importancia": "Se trata de una reorganización interna en la que ILC mantendrá el control indirecto de Vida Cámara, sin cambios directos informados en el patrimonio de sus accionistas.",
+  "cifras": [
+   {
+    "dato": "Participación de ILC en Vida Cámara a transferir: 99,99%",
+    "cita": "representativas del 99,99% de su capital suscrito y pagado.",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de ingreso del trámite de autorización ante la CMF: 13 de julio de 2026",
+    "cita": "presentada ante la CMF con fecha 13 de julio de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }
