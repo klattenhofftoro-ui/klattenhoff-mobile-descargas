@@ -33,5 +33,40 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026080562641": {
+  "fecha": "2026-08-31",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "Enel Americas finaliza con éxito su programa de compra de acciones",
+  "resumen": "Enel Américas informó el término de su programa de adquisición de acciones de propia emisión a través de una oferta pública administrada por Banchile Corredores. La oferta, vigente entre el 31 de julio y el 29 de agosto de 2026, recibió aceptaciones que superaron lo ofrecido, por lo que la operación se declaró exitosa y se aplicará una prorrata.",
+  "importancia": "Los accionistas que enviaron órdenes de venta verán adquiridas sus acciones mediante una prorrata efectiva y la liquidación del proceso se realizará el 2 de septiembre de 2026.",
+  "cifras": [
+   {
+    "dato": "Porcentaje de acciones ofrecidas para adquirir: 5%",
+    "cita": "adquisición, a través de dicho mecanismo de prorrata, de un 5% de las acciones",
+    "comprobada": true
+   },
+   {
+    "dato": "Cantidad de acciones que la compañía ofreció adquirir: 5.149.434.697",
+    "cita": "5.149.434.697 acciones",
+    "comprobada": true
+   },
+   {
+    "dato": "Precio por acción: $93,36",
+    "cita": "a un precio de $93,36 por acción.",
+    "comprobada": true
+   },
+   {
+    "dato": "Total de acciones recibidas en aceptaciones y órdenes de venta: 11.165.626.648",
+    "cita": "un total de 11.165.626.648 acciones de la Compañía",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de liquidación de la oferta pública: 2 de septiembre de 2026",
+    "cita": "el día 2 de septiembre de 2026.",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

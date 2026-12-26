@@ -33,5 +33,25 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026090570779": {
+  "fecha": "2026-09-01",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación Otros",
+  "titulo": "LATAM inicia recompra de hasta un 1% de sus acciones",
+  "resumen": "El Directorio de LATAM Airlines Group S.A. acordó iniciar el programa de adquisición de acciones propias aprobado el 3 de agosto de 2026. La compra se realizará directamente en la Bolsa de Comercio de Santiago en condiciones de mercado por un plazo de 180 días.",
+  "importancia": "Los accionistas podrán vender hasta un 1% del capital accionario de la sociedad directamente en rueda de bolsa durante el periodo establecido sin necesidad de prorrata.",
+  "cifras": [
+   {
+    "dato": "Plazo del programa de adquisición: 180 días",
+    "cita": "durante un plazo de 180 días contados desde esta misma fecha",
+    "comprobada": true
+   },
+   {
+    "dato": "Porcentaje máximo de adquisición: hasta un 1%",
+    "cita": "por hasta un 1% del capital accionario de la Sociedad",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

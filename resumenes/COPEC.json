@@ -33,5 +33,25 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026090594219": {
+  "fecha": "2026-09-11",
+  "materia": "Otros",
+  "titulo": "Aprobación y firma de contrato de apoyo financiero a Arauco",
+  "resumen": "La Junta Extraordinaria de Accionistas de Celulosa Arauco y Constitución aprobó la celebración de un contrato de compromiso de aporte de capital con Empresas Copec. El contrato fue firmado y la operación quedó sujeta a la ocurrencia de determinados eventos de activación.",
+  "importancia": "No implica un desembolso inmediato para Empresas Copec y sus efectos financieros dependerán de eventos futuros.",
+  "cifras": [
+   {
+    "dato": "Monto de hasta US$450 millones",
+    "cita": "monto de hasta US$450 millones",
+    "comprobada": null
+   },
+   {
+    "dato": "Plazo hasta el 31 de diciembre de 2028",
+    "cita": "31 de diciembre de 2028",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

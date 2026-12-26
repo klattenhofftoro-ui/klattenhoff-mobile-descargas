@@ -68,5 +68,14 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026090604367": {
+  "fecha": "2026-09-16",
+  "materia": "Otros",
+  "titulo": "Incidente de ciberseguridad en sistemas de Forus S.A.",
+  "resumen": "La Sociedad Forus S.A. informó a la Comisión para el Mercado Financiero que el día de ayer sus sistemas informáticos sufrieron un incidente de ciberseguridad causado por un agente externo. La empresa activó sus protocolos de prevención y respuesta, logrando contener el incidente y operar con normalidad en sus tiendas, aunque algunos canales de venta presentan intermitencias.",
+  "importancia": "A la fecha no se cuenta con información que permita proyectar los efectos financieros del incidente sobre los activos, pasivos o resultados de la Sociedad.",
+  "cifras": [],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

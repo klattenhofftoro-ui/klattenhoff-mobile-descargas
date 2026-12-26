@@ -28,5 +28,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026080564431": {
+  "fecha": "2026-08-31",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Viña Concha y Toro repartirá dividendo de $5,00 por acción",
+  "resumen": "El Directorio de Viña Concha y Toro S.A. acordó en sesión extraordinaria repartir un dividendo provisorio de $5,00 por acción con cargo a las utilidades del ejercicio 2026. Este dividendo se pagará a partir del día 30 de septiembre de 2026 a quienes figuren inscritos en el Registro de Accionistas a la medianoche del quinto día hábil anterior a esa fecha, esto es, el 24 de septiembre de 2026.",
+  "importancia": "Los accionistas inscritos al 24 de septiembre de 2026 recibirán un pago en dinero de $5,00 por acción a partir del 30 de septiembre de 2026.",
+  "cifras": [
+   {
+    "dato": "Dividendo provisorio: $5,00 por acción",
+    "cita": "$5,00 (cinco pesos) por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Monto total del dividendo: $3.548.500.000",
+    "cita": "$3.548.500.000",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago: 30 de septiembre de 2026",
+    "cita": "30/09/26",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha límite para accionistas: 24 de septiembre de 2026",
+    "cita": "24 / 09 / 26",
+    "comprobada": null
+   },
+   {
+    "dato": "Número de acciones: 709.700.000",
+    "cita": "709.700.000",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

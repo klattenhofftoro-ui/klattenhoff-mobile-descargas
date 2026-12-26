@@ -93,5 +93,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026080557122": {
+  "fecha": "2026-08-26",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Plaza S.A. reparte dividendo provisorio de $30 por acción",
+  "resumen": "El directorio de Plaza S.A. acordó en su sesión del 26 de agosto de 2026 distribuir un dividendo provisorio con cargo a las utilidades de ese ejercicio. Tienen derecho los titulares de acciones inscritos al cierre del 9 de septiembre de 2026, y el pago se efectuará a partir del 15 de septiembre de 2026.",
+  "importancia": "Los accionistas inscritos al 9 de septiembre de 2026 recibirán un dividendo provisorio de $30 por acción a partir del 15 de septiembre de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo: $65.700.000.000",
+    "cita": "$65.700.000.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto del dividendo por acción: $30",
+    "cita": "$30 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 15 de septiembre de 2026",
+    "cita": "15 de septiembre de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha límite para tener acciones con derecho: 9 de septiembre de 2026",
+    "cita": "9 de septiembre de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Número total de acciones: 2.190.000.000",
+    "cita": "2.190.000.000",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
