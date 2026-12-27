@@ -58,5 +58,25 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026050354287": {
+  "fecha": "2026-05-27",
+  "materia": "Cambios en la administración",
+  "titulo": "Designacion de director reemplazante",
+  "resumen": "El directorio de SalfaCorp S.A. acordo unanimemente designar a don Fernando Zuniga Ziliani como director reemplazante. Esta decision se tomo en la sesion ordinaria de directorio celebrada el 26 de mayo de 2026. El nuevo director reemplaza a don Andres Navarro Haeussler, quien renuncio el 15 de mayo de 2026.",
+  "importancia": "El director reemplazante ejercera su cargo hasta la celebracion de la proxima junta ordinaria de accionistas, donde se procedera a la renovacion total del directorio.",
+  "cifras": [
+   {
+    "dato": "Fecha de la sesion de directorio: 26 de mayo de 2026",
+    "cita": "celebrada el día 26 de mayo de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de renuncia del anterior director: 15 de mayo de 2026",
+    "cita": "con fecha 15 de mayo de 2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

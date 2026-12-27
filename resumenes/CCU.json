@@ -58,5 +58,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026050359676": {
+  "fecha": "2026-05-29",
+  "materia": "Cambios en la administración",
+  "titulo": "Cambios en la gerencia general y el directorio de CCU",
+  "resumen": "La compañía informó la renuncia de Carlos Molina y Rodrigo Hinzpeter a sus cargos en el directorio, los cuales serán reemplazados por Alexandre Othenio Carreteiro y Patricio Jottar. Además, Patricio Jottar cesará como gerente general y asumirá en su lugar Eduardo Ffrench-Davis Rodríguez a partir del 1 de julio de 2026. Debido a estas renuncias, se deberá proceder a la renovación total del directorio en la próxima Junta Ordinaria de Accionistas.",
+  "importancia": "Genera cambios significativos en la plana directiva y la gerencia general de la sociedad, obligando además a una renovación total del directorio en la próxima junta de accionistas.",
+  "cifras": [
+   {
+    "dato": "Renuncia de Carlos Molina: 31 de julio de 2026",
+    "cita": "con efecto a contar del próximo día 31 de julio de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Asunción de Alexandre Othenio Carreteiro: 1 de agosto de 2026",
+    "cita": "con fecha 1 de agosto de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Renuncia de Rodrigo Hinzpeter: 30 de junio de 2026",
+    "cita": "con efecto a contar del próximo día 30 de junio de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Asunción de Patricio Jottar en el directorio: 1 de julio de 2026",
+    "cita": "con fecha 1 de julio de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Asunción de Eduardo Ffrench-Davis como gerente general: 1 de julio de 2026",
+    "cita": "a contar del 1 de julio de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

@@ -23,5 +23,20 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026050353255": {
+  "fecha": "2026-05-26",
+  "materia": "Cambios en la administración",
+  "titulo": "Renuncia y elección de vicepresidente en SQM",
+  "resumen": "Gonzalo Guerrero Yamamoto renunció a su cargo de vicepresidente del directorio de Sociedad Química y Minera de Chile S.A. En su reemplazo, el directorio eligió a Hernán Büchi Buc como nuevo vicepresidente en sesión ordinaria celebrada el 26 de mayo de 2026.",
+  "importancia": "Es un cambio en la estructura directiva de la empresa que no afecta directamente el patrimonio ni los dividendos de los accionistas.",
+  "cifras": [
+   {
+    "dato": "Fecha del cambio en la vicepresidencia del directorio: 26 de mayo de 2026",
+    "cita": "Santiago, 26 de mayo de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

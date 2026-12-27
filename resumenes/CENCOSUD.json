@@ -102,5 +102,20 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026050359602": {
+  "fecha": "2026-05-29",
+  "materia": "Junta extraordinaria de accionistas, citaciones, acuerdos y proposiciones",
+  "titulo": "Cencosud cita a junta para votar programa de recompra de acciones",
+  "resumen": "El Directorio de Cencosud acordó citar a una Junta Extraordinaria de Accionistas para el día 09 de julio de 2026. En ella se someterá a votación la creación de un programa de adquisición de acciones de propia emisión y la fijación de sus condiciones. La sociedad habilitará mecanismos tecnológicos para que los accionistas puedan asistir y votar a distancia.",
+  "importancia": "Los accionistas podrán pronunciarse sobre la recompra de acciones de la propia empresa y participar de manera remota en la junta convocada.",
+  "cifras": [
+   {
+    "dato": "Fecha de celebración de la Junta Extraordinaria de Accionistas: 09 de julio de 2026",
+    "cita": "celebrarse el día 09 de julio de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }

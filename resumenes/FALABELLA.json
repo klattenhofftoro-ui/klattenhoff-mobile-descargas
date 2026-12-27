@@ -77,5 +77,20 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026050352888": {
+  "fecha": "2026-05-26",
+  "materia": "Otros",
+  "titulo": "Reducen directorios de filiales y modifican política",
+  "resumen": "El Directorio de Falabella S.A. acordó modificar su Política de Elección de Directores en Filiales. Además, se instruyó reducir el número de integrantes de los directorios de Falabella Retail, Sodimac, Tottus y Falabella Inversiones Financieras de 9 a 7 miembros y elegir a sus nuevos integrantes en juntas extraordinarias.",
+  "importancia": "Este acuerdo modifica la estructura de gobierno corporativo de las filiales de la sociedad mediante la reducción del tamaño de sus directorios y la renovación de sus integrantes, sin implicar un efecto financiero directo como el reparto de dividendos.",
+  "cifras": [
+   {
+    "dato": "Reducción de integrantes de los directorios de las filiales de 9 a 7 miembros",
+    "cita": "reducir el número de los integrantes de cada uno de los directorios de ellas de 9 a 7 miembros",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
