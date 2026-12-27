@@ -113,5 +113,40 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026060420614": {
+  "fecha": "2026-06-24",
+  "materia": "Colocación de valores en mercados internacionales y/o nacionales",
+  "titulo": "CMPC garantiza emisión de bonos de su filial",
+  "resumen": "Empresas CMPC S.A. se constituyó en garante y codeudor solidario de su filial Inversiones CMPC S.A. por la emisión de los Bonos de la Serie S en el mercado local. Los recursos obtenidos se destinarán al refinanciamiento de pasivos de la compañía y sus filiales.",
+  "importancia": "Este trámite corporativo no tiene un efecto directo e inmediato en el reparto de dividendos para los accionistas, ya que los fondos se usarán para refinanciar deudas.",
+  "cifras": [
+   {
+    "dato": "Monto de los bonos colocados de la Serie S: 7.000.000 de Unidades de Fomento",
+    "cita": "por un monto de 7.000.000 de Unidades de Fomento",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de vencimiento de los bonos: 15 de agosto de 2058",
+    "cita": "con fecha de vencimiento para el 15 de agosto de 2058",
+    "comprobada": true
+   },
+   {
+    "dato": "Tasa cupón de los bonos: 3,90%",
+    "cita": "con una tasa cupón de 3,90%",
+    "comprobada": true
+   },
+   {
+    "dato": "Tasa efectiva de colocación: 4,16%",
+    "cita": "La tasa efectiva de colocación fue de 4,16%",
+    "comprobada": true
+   },
+   {
+    "dato": "Margen de colocación local: 1,74%",
+    "cita": "de 1,74%",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

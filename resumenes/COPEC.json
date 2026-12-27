@@ -78,5 +78,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026070435658": {
+  "fecha": "2026-07-02",
+  "materia": "Colocación de valores en mercados internacionales y/o nacionales",
+  "titulo": "Empresas Copec coloca bonos por 5,8 millones de UF en el mercado local",
+  "resumen": "Empresas Copec colocó dos series de bonos en el mercado local por un total conjunto de 5,8 millones de UF, con plazos de 10 y 20 años. La colocación fue intermediada por Scotia Corredora de Bolsa Chile Limitada. Los recursos recaudados se destinarán al refinanciamiento de pasivos de corto y largo plazo de la sociedad o de sus filiales.",
+  "importancia": "La sociedad estima que esta emisión de bonos no tendrá efectos significativos en sus estados financieros.",
+  "cifras": [
+   {
+    "dato": "Monto colocado Serie AO: 2.500.000 UF a 10 años plazo",
+    "cita": "por una suma total de 2.500.000 Unidades de Fomento (\"UF\"), a 10 años plazo.",
+    "comprobada": null
+   },
+   {
+    "dato": "Tasa de colocación Serie AO: 3,34%",
+    "cita": "La emisión alcanzó una tasa de colocación de 3,34%.",
+    "comprobada": null
+   },
+   {
+    "dato": "Monto colocado Serie AP: 3.300.000 UF a 20 años plazo",
+    "cita": "por una suma total de 3.300.000 UF, a 20 años plazo.",
+    "comprobada": null
+   },
+   {
+    "dato": "Tasa de colocación Serie AP: 3,46%",
+    "cita": "La emisión alcanzó una tasa de colocación de 3,46%.",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago de capital Serie AO: 1 de junio de 2036",
+    "cita": "en una única cuota, pagadera el 1 de junio de 2036.",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }

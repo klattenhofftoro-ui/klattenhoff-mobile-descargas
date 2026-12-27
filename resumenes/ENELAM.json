@@ -133,5 +133,25 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026060419659": {
+  "fecha": "2026-06-24",
+  "materia": "Cambios en la administración",
+  "titulo": "Renuncia y designación de presidente del directorio en Enel Américas",
+  "resumen": "Borja Acha Besga presentó su renuncia como director y presidente del directorio de Enel Américas por razones personales, la cual se hará efectiva el 1 de julio de 2026. En su reemplazo, Beatriz Saiz Martí fue designada como nueva integrante y presidenta del directorio a partir de la misma fecha.",
+  "importancia": "Este cambio en la máxima conducción de la compañía es un trámite de gobernanza corporativa sin un efecto financiero directo inmediato mencionado para el valor de las acciones.",
+  "cifras": [
+   {
+    "dato": "Fecha en que se hace efectiva la renuncia: 1 de julio de 2026",
+    "cita": "efectiva a contar del día 1 de julio de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha en que asume la nueva presidenta: 1 de julio de 2026",
+    "cita": "partir del día 1 de julio de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
