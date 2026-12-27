@@ -18,5 +18,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026060374670": {
+  "fecha": "2026-06-04",
+  "materia": "Colocación de valores en mercados internacionales y/o nacionales",
+  "titulo": "Colocación de Bonos Serie D por UF 3.000.000",
+  "resumen": "ENGIE Energía Chile S.A. informó la colocación de Bonos Serie D en el mercado local por un total de UF 3.000.000 a un plazo de 7 años. Esta emisión verde tiene como objetivo financiar y refinanciar proyectos de energía renovable.",
+  "importancia": "La emisión de bonos verdes busca el financiamiento de proyectos de energía renovable de la sociedad.",
+  "cifras": [
+   {
+    "dato": "Monto total de colocación: UF 3.000.000",
+    "cita": "UF 3.000.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Plazo de los bonos: 7 años",
+    "cita": "7 años plazo",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de vencimiento: 15 de mayo de 2033",
+    "cita": "vencimiento el día 15 de mayo de 2033",
+    "comprobada": true
+   },
+   {
+    "dato": "Tasa cupón: 2,95% anual",
+    "cita": "tasa cupón es de 2,95% anual",
+    "comprobada": true
+   },
+   {
+    "dato": "Tasa efectiva de colocación: 3,17% anual",
+    "cita": "tasa efectiva de colocación fue de 3,17% anual",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

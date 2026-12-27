@@ -153,5 +153,35 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026060408299": {
+  "fecha": "2026-06-18",
+  "materia": "Junta extraordinaria de accionistas, citaciones, acuerdos y proposiciones",
+  "titulo": "Enel Américas cita a Junta Extraordinaria de Accionistas",
+  "resumen": "El Directorio de Enel Américas S.A. acordó citar a una Junta Extraordinaria de Accionistas para el 23 de julio de 2026. La reunión tiene como objetivo proponer la creación de un programa de adquisición de acciones de propia emisión de hasta el 5%.",
+  "importancia": "Los accionistas deberán decidir sobre la aprobación de un programa de recompra de hasta el 5% de las acciones de la Compañía.",
+  "cifras": [
+   {
+    "dato": "Fecha de la Junta Extraordinaria de Accionistas: 23 de julio de 2026",
+    "cita": "para el día 23 de julio de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Porcentaje máximo de acciones a adquirir: hasta un 5%",
+    "cita": "hasta 5% de las acciones",
+    "comprobada": true
+   },
+   {
+    "dato": "Duración del programa de adquisición: 90 días",
+    "cita": "90 días a contar de la fecha de la Junta",
+    "comprobada": true
+   },
+   {
+    "dato": "Premio sobre el precio de adquisición: hasta un 15%",
+    "cita": "más un premio de hasta un 15%",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

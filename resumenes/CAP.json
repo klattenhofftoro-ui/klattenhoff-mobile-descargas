@@ -53,5 +53,60 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026060375464": {
+  "fecha": "2026-06-05",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "CAP acuerda fusionar activos siderúrgicos de Huachipato con AZA",
+  "resumen": "CAP S.A. celebró un contrato de promesa con Aceros AZA S.A. para combinar sus activos siderúrgicos mediante la venta de su filial Compañía Siderúrgica Huachipato y una posterior fusión. El acuerdo incluye una reorganización societaria previa y está sujeto a la aprobación de la Fiscalía Nacional Económica.",
+  "importancia": "La operación generará un valor económico estimado para CAP entre US$ 130.000.000 y US$ 150.000.000, además de permitir la reconversión y desarrollo territorial del distrito industrial de Huachipato.",
+  "cifras": [
+   {
+    "dato": "Contraprestación total de US$ 130.000.000",
+    "cita": "será de US$130.000.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Pago en dinero de US$ 25.000.000",
+    "cita": "un pago en dinero por US$25.000.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Pago en especie de US$ 62.500.000 por el 15% de AZA",
+    "cita": "en especie consistente en la suscripción de acciones de pago de nueva emisión emitidas por AZA, avaluadas en US$62.500.000 y representativas del 15% del capital",
+    "comprobada": true
+   },
+   {
+    "dato": "Pago adicional contingente de US$ 42.500.000",
+    "cita": "un pago adicional de US$42.500.000, contingente a la puesta en marcha",
+    "comprobada": true
+   },
+   {
+    "dato": "Valor económico esperado para CAP entre US$ 130.000.000 y US$ 150.000.000",
+    "cita": "se estima entre US$ 130.000.000 y US$ 150.000.000",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026060368255": {
+  "fecha": "2026-06-03",
+  "materia": "Otros",
+  "titulo": "CAP negocia combinar activos de Huachipato con AZA",
+  "resumen": "CAP S.A. está negociando con Aceros AZA S.A. un acuerdo para combinar parte de los activos siderúrgicos de Compañía Siderúrgica Huachipato S.A. y las capacidades productivas de AZA. La operación contempla una reorganización societaria para enajenar las acciones que CAP mantiene en Huachipato, generando eficiencias y un proyecto de integración industrial. El anuncio deja sin efecto el carácter reservado de los acuerdos adoptados el 16 de enero de 2026.",
+  "importancia": "La operación está sujeta a negociaciones en curso y a futuras aprobaciones, por lo que sus valores e impactos financieros específicos aún no están determinados y dependen del cierre de los contratos y autorizaciones.",
+  "cifras": [
+   {
+    "dato": "Porcentaje de superficie del complejo industrial que retendría CSH: aproximadamente 20%",
+    "cita": "retenga aproximadamente el 20% de la superficie del complejo",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de los acuerdos adoptados por el Directorio de CAP informados previamente a la CMF: 16 de enero de 2026",
+    "cita": "informados a esta Comisión con fecha 16 de enero de 2026.",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

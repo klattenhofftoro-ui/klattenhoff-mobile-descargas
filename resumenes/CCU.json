@@ -28,5 +28,35 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026060377814": {
+  "fecha": "2026-06-05",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "CCU adquiere el 100% de Aguas CCU-Nestlé",
+  "resumen": "El 5 de junio de 2026, CCU suscribió un acuerdo para comprar el 49,9% restante de la participación accionaria de Aguas CCU-Nestlé a Nestlé Chile S.A. Con esta transacción, CCU pasa a ser titular directa e indirectamente del 100% del capital accionario de dicha sociedad.",
+  "importancia": "CCU pasa a ser titular del 100% de Aguas CCU-Nestlé, y a esta fecha todavía no es posible determinar los efectos financieros definitivos.",
+  "cifras": [
+   {
+    "dato": "Porcentaje de participación adquirido: 49,9%",
+    "cita": "adquirió el 49,9% de la participación accionaria",
+    "comprobada": null
+   },
+   {
+    "dato": "Porcentaje de participación restante: 50,1%",
+    "cita": "detenta el 50,1% restante",
+    "comprobada": null
+   },
+   {
+    "dato": "Valor empresa (enterprise value) del 100%: CLP 322.377 millones",
+    "cita": "CLP 322.377 millones",
+    "comprobada": null
+   },
+   {
+    "dato": "Precio de compra al cierre: CLP 164.597 millones",
+    "cita": "CLP 164.597 millones",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
