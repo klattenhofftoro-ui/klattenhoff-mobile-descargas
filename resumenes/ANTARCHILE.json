@@ -1,0 +1,62 @@
+{
+ "2026050349990": {
+  "fecha": "2026-05-25",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación Cambios en la propiedad y/o toma de control",
+  "titulo": "Inversiones Angelini aumenta su participación en AntarChile al 79,5%",
+  "resumen": "Inversiones Angelini y Compañía Limitada concretó la compra de 22.703.958 acciones de AntarChile S.A. mediante el mecanismo de subasta de cierre en la Bolsa de Comercio de Santiago. Con esta transacción, el grupo controlador incrementó su participación en la empresa desde aproximadamente un 74,5% hasta cerca del 79,5%.",
+  "importancia": "Para los accionistas, la operación no genera impacto en la empresa misma, ya que la sociedad estima que no tendrá efectos financieros sobre sus activos, pasivos o resultados.",
+  "cifras": [
+   {
+    "dato": "Acciones adquiridas: 22.703.958 (aprox. 5% de la sociedad)",
+    "cita": "Inversiones Angelini y Compañía Limitada adquirió 22.703.958 acciones de AntarChile S.A.",
+    "comprobada": null
+   },
+   {
+    "dato": "Precio total de la compra: $194.118.840.900",
+    "cita": "por un precio total de $ 194.118.840.900.",
+    "comprobada": null
+   },
+   {
+    "dato": "Aumento de participación del controlador: de 74,5% a 79,5% aprox.",
+    "cita": "el grupo controlador de esta última aumentó su participación total del 74,5% al 79,5%,",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
+ },
+ "2026050334468": {
+  "fecha": "2026-05-18",
+  "materia": "Cambios en la propiedad y/o toma de control",
+  "titulo": "Inversiones Angelini lanza poder comprador por hasta el 5% de AntarChile",
+  "resumen": "Inversiones Angelini y Compañía Limitada, parte del grupo controlador de AntarChile S.A., confirió un poder comprador a Banchile Corredores de Bolsa para adquirir hasta el 5% de las acciones de la sociedad a un precio máximo de $10.000 por acción. La operación se llevará a cabo el 25 de mayo de 2026 mediante el mecanismo de Subasta de Cierre en la Bolsa de Comercio de Santiago. Si se compra el total ofrecido, la participación del grupo controlador aumentará aproximadamente de 74,5% a 79,5%.",
+  "importancia": "La empresa estima que la operación no tendrá efectos financieros en sus activos, pasivos ni resultados, aunque elevará la concentración de acciones en manos del grupo controlador.",
+  "cifras": [
+   {
+    "dato": "Porcentaje máximo de acciones a comprar: hasta el 5%",
+    "cita": "poder comprador de acciones por hasta el 5% de las acciones de la Sociedad",
+    "comprobada": null
+   },
+   {
+    "dato": "Precio máximo por acción: $10.000",
+    "cita": "a un precio máximo de $ 10.000 por acción.",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de ejecución de la compra: 25 de mayo de 2026",
+    "cita": "el día 25 de mayo de 2026.",
+    "comprobada": null
+   },
+   {
+    "dato": "Participación previa de los controladores: 74,5%",
+    "cita": "subirá del 74,5 %",
+    "comprobada": null
+   },
+   {
+    "dato": "Participación estimada tras la compra: 79,5%",
+    "cita": "al 79,5 %, aproximadamente.",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
+ }
+}

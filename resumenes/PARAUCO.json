@@ -28,5 +28,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026050341991": {
+  "fecha": "2026-05-20",
+  "materia": "Otros",
+  "titulo": "Parque Arauco acuerda compra de Mall Paseo Quilín por UF 2.650.000",
+  "resumen": "El directorio de Parque Arauco aprobó un acuerdo de intenciones vinculante para adquirir el 100% de las acciones de las sociedades dueñas del Mall Paseo Quilín. En la operación participan los señores Carlos, Emilio y Arturo Cousiño Valdés junto a sociedades familiares, con miras a cerrar la transacción durante el segundo semestre de 2026. El precio se calculará sobre un valor de activo de UF 2.650.000 y estará sujeto a recálculos y autorizaciones regulatorias.",
+  "importancia": "A la fecha no es posible determinar los efectos financieros que esta compra tendrá para Parque Arauco S.A.",
+  "cifras": [
+   {
+    "dato": "Valor base del activo: UF 2.650.000",
+    "cita": "valor total de activo de UF 2.650.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Superficie arrendable del centro comercial: 47.000 metros cuadrados",
+    "cita": "centro comercial de 47.000 metros cuadrados arrendables",
+    "comprobada": true
+   },
+   {
+    "dato": "Pago al cierre de la transacción: 60%",
+    "cita": "un 60% al cierre de la Transacción",
+    "comprobada": true
+   },
+   {
+    "dato": "Pago al sexto mes desde el cierre: 40%",
+    "cita": "el 40% restante en al sexto mes contado desde el cierre",
+    "comprobada": true
+   },
+   {
+    "dato": "Plazo estimado para materializar la transacción: segundo semestre de 2026",
+    "cita": "materializar la Transacción dentro del segundo semestre de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }
