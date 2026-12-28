@@ -98,5 +98,30 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026050325516": {
+  "fecha": "2026-05-13",
+  "materia": "Otros",
+  "titulo": "Rectificacion de numero de acciones en pago de dividendo",
+  "resumen": "SMU S.A. informa un error de digitacion en el numero total de acciones que acceden al beneficio de un dividendo definitivo. El numero correcto de acciones que accedieron al pago es 5.739.359.097, segun se detalla en el formulario rectificado enviado a la Comision para el Mercado Financiero.",
+  "importancia": "Corresponde a la rectificacion de un dato administrativo sobre el numero total de acciones con derecho a dividendo, sin alterar los montos ya acordados.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo: $8.513.593.104",
+    "cita": "la cantidad total de $8.513.593.104.-",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo por accion: $1,48337",
+    "cita": "$1,48337 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Numero de acciones con derecho: 5.739.359.097",
+    "cita": "5.739.359.097 que finalmente accedieron al beneficio del pago",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

@@ -148,5 +148,35 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026040300745": {
+  "fecha": "2026-04-30",
+  "materia": "Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones. Reparto de utilidades (pago de dividendos)",
+  "titulo": "CMPC reparte dividendo definitivo de USD 0,0105",
+  "resumen": "La Junta Ordinaria de Accionistas de Empresas CMPC S.A. acordó distribuir un dividendo definitivo de USD 0,0105 por acción con cargo al ejercicio 2025. Además, aprobó el balance y la política de dividendos para el año 2026, y designó a los auditores externos.",
+  "importancia": "Los accionistas inscritos recibirán el pago del dividendo a partir del 12 de mayo de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto del dividendo definitivo: USD 0,0105 por acción",
+    "cita": "USD 0,0105 por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 12 de mayo de 2026",
+    "cita": "12 de mayo de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha límite de inscripción en el Registro de Accionistas: 6 de mayo de 2026",
+    "cita": "6 de mayo de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Porcentaje de distribución de la utilidad líquida: 30%",
+    "cita": "un 30% de la Utilidad Líquida Distribuible",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
