@@ -53,5 +53,35 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026040289919": {
+  "fecha": "2026-04-28",
+  "materia": "Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones. Reparto de utilidades (pago de dividendos)",
+  "titulo": "Engie repartirá dividendo de US$ 0,063 por acción y renueva directorio",
+  "resumen": "La junta de accionistas de ENGIE Energía Chile acordó la distribución de un dividendo definitivo con cargo a las utilidades de 2025 por US$ 66.851.551,15. Además, se eligió a la nueva mesa directiva, designando a don Pascal Renaud como presidente del directorio, y se ratificó a KPMG como empresa de auditoría externa para 2026.",
+  "importancia": "Los accionistas que figuren inscritos cinco días hábiles antes recibirán un pago en pesos equivalente a US$ 0,0634680819 por acción el día 27 de mayo de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto total a repartir en dividendo: US$ 66.851.551,15",
+    "cita": "la cantidad de US$ 66.851.551,15",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo por acción: US$ 0,0634680819",
+    "cita": "un dividendo de US$ 0,0634680819 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 27 de mayo de 2026",
+    "cita": "se pagará el día 27 de mayo de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de publicación del dólar observado aplicable: 20 de mayo de 2026",
+    "cita": "Diario Oficial el día 20 de mayo de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }

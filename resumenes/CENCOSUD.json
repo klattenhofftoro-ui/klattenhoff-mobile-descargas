@@ -117,5 +117,50 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026040283512": {
+  "fecha": "2026-04-24",
+  "materia": "Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones.",
+  "titulo": "Cencosud aprueba dividendo definitivo de $25 por acción",
+  "resumen": "En la junta ordinaria de accionistas de Cencosud se acordó distribuir un dividendo definitivo de $25 por acción con cargo a las utilidades de 2025, totalizando más de $68.850 millones. Además, se definieron las remuneraciones del directorio para el ejercicio 2026 y se nombró a PwC como empresa auditora externa.",
+  "importancia": "Los accionistas recibirán un pago en dinero de $25 por cada acción que posean de la compañía.",
+  "cifras": [
+   {
+    "dato": "Dividendo por acción: $25",
+    "cita": "equivalente a $25 por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Monto total a repartir en dividendos: $68.850.248.500",
+    "cita": "monto total de $68.850.248.500",
+    "comprobada": null
+   },
+   {
+    "dato": "Porcentaje de utilidades distribuibles a repartir: 30,23493%",
+    "cita": "representa un 30,23493% de las utilidades líquidas distribuibles",
+    "comprobada": null
+   },
+   {
+    "dato": "Remuneración mensual por director para 2026: 330 Unidades de Fomento",
+    "cita": "330 Unidades de Fomento mensuales para quienes ejerzan el cargo de Director",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
+ },
+ "2026040281235": {
+  "fecha": "2026-04-23",
+  "materia": "Cambios en la administración",
+  "titulo": "Manfred Paulmann asume como nuevo presidente del directorio de Cencosud",
+  "resumen": "Julio Moura Neto presentó su renuncia a la presidencia del directorio de Cencosud S.A., manteniéndose como director de la sociedad. En su lugar, el directorio acordó por unanimidad designar a Manfred Paulmann como nuevo presidente. El cambio comenzará a regir a contar del 24 de abril de 2026, al inicio de la sesión posterior a la junta ordinaria de accionistas.",
+  "importancia": "Es una designación en el gobierno corporativo de la sociedad que no genera un impacto financiero directo ni inmediato para los accionistas.",
+  "cifras": [
+   {
+    "dato": "Fecha en que se hace efectiva la renuncia y nueva designación: 24 de abril de 2026",
+    "cita": "se hará efectiva a contar del día 24 de abril de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }
