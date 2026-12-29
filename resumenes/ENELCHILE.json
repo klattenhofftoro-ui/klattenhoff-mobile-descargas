@@ -33,5 +33,35 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026040291082": {
+  "fecha": "2026-04-28",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Enel Chile reparte dividendo definitivo",
+  "resumen": "En la Junta Ordinaria de Accionistas de Enel Chile S.A., celebrada el 28 de abril de 2026, se acordó distribuir un dividendo definitivo correspondiente a las utilidades del ejercicio 2025. El pago se realizará el 20 de mayo de 2026 en pesos chilenos.",
+  "importancia": "Los accionistas recibirán un dividendo definitivo efectivo de US$0,003123519916077 por acción, descontando el dividendo provisorio pagado en enero de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto efectivo a repartir: US$216.043.119",
+    "cita": "el monto efectivo a repartir es de US$216.043.119",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo por acción: US$0,003123519916077",
+    "cita": "US$ 0,003123519916077 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago: 20 de mayo de 2026",
+    "cita": "El referido dividendo se pagará el día 20 de mayo de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha límite de acciones con derecho: 14.05.2026",
+    "cita": "14.05.2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

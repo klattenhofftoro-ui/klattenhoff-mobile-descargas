@@ -63,5 +63,35 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026040300414": {
+  "fecha": "2026-04-30",
+  "materia": "Colocación de valores en mercados internacionales y/o nacionales",
+  "titulo": "Fijan precio y fechas para emisión de acciones de Parque Arauco",
+  "resumen": "El Directorio de Parque Arauco S.A. acordó fijar el precio de colocación de las acciones ofrecidas a los accionistas debido a un aumento de capital. El período de opción preferente comenzará el 4 de mayo de 2026 y terminará el 2 de junio de 2026.",
+  "importancia": "Los accionistas podrán suscribir las nuevas acciones pagando al contado un precio determinado durante el plazo establecido.",
+  "cifras": [
+   {
+    "dato": "Número de acciones ofrecidas: 75.855.707",
+    "cita": "las 75.855.707 acciones que serán ofrecidas",
+    "comprobada": true
+   },
+   {
+    "dato": "Precio de colocación por acción: $3.600",
+    "cita": "fijar en $3.600.- por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Inicio del período de opción preferente: 4 de mayo de 2026",
+    "cita": "iniciará con fecha 4 de mayo de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Término del período de opción preferente: 2 de junio de 2026",
+    "cita": "concluirá con fecha 2 de junio de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

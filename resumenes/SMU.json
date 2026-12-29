@@ -123,5 +123,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026050322873": {
+  "fecha": "2026-05-11",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "SMU repartirá dividendo provisorio",
+  "resumen": "El directorio de SMU S.A. acordó en sesión extraordinaria repartir un dividendo provisorio con cargo a las utilidades del ejercicio 2026. Este pago se efectuará a contar del 3 de junio de 2026 a los accionistas inscritos.",
+  "importancia": "Los accionistas recibirán un dividendo provisorio de $0,05487 por acción a partir del 3 de junio de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo: $314.918.634",
+    "cita": "la cantidad total de $314.918.634-",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto del dividendo por acción: $0,05487",
+    "cita": "un dividendo de $0,05487 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 3 de junio de 2026",
+    "cita": "contar del día 3 de junio de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de publicación del aviso: 27 de mayo de 2026",
+    "cita": "efectuará el día 27 de mayo de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Número total de acciones con derecho: 5.739.359.097",
+    "cita": "Número de acciones: 5.739.359.097",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
