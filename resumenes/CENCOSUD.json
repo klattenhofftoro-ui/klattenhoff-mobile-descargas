@@ -162,5 +162,35 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026040261732": {
+  "fecha": "2026-04-15",
+  "materia": "Colocación de valores en mercados internacionales y/o nacionales",
+  "titulo": "Cencosud emite bonos en el extranjero y refinancia deuda de 2027",
+  "resumen": "Cencosud emitió bonos en mercados internacionales por un monto total de US$ 500.000.000, con vencimiento a 10 años y una tasa de interés de 5,750%. Además, la Sociedad adquirió Bonos 2027 ofertados en venta por un valor nominal de US$648.530.000 y ejercerá la opción de rescate total del saldo restante de dichos bonos para el 15 de mayo de 2026.",
+  "importancia": "Esta operación de emisión de nuevos bonos y refinanciamiento de pasivos anteriores busca gestionar los compromisos financieros internacionales de la Sociedad.",
+  "cifras": [
+   {
+    "dato": "Monto total de emisión de bonos: US$ 500.000.000",
+    "cita": "US$ 500.000.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Tasa de interés de los nuevos bonos: 5,750%",
+    "cita": "5,750%",
+    "comprobada": true
+   },
+   {
+    "dato": "Valor nominal total de Bonos 2027 ofertados en venta: US$648.530.000",
+    "cita": "US$648.530.000",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de ejecución del rescate total del saldo de los Bonos 2027: 15 de mayo de 2026",
+    "cita": "15 de mayo de 2026",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
