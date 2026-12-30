@@ -108,5 +108,55 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026040280500": {
+  "fecha": "2026-04-23",
+  "materia": "Cambios en la administración",
+  "titulo": "Eleccion de Directorio y Comite de Directores",
+  "resumen": "En la Junta Ordinaria de Accionistas de LATAM celebrada el 23 de abril de 2026 se eligieron los miembros del Directorio por un periodo de dos anos. Como Presidente fue designado Ignacio Cueto Plaza y como Vicepresidente Bornah Moghbel. Asimismo, se constituyo el Comite de Directores integrado por Frederico F. Curado, Luis Felipe Ceron Ceron y Marcos Buchi Buc.",
+  "importancia": "Define la nueva conformacion de laadministracion superior y los miembros del comite que velaran por la gestion de la sociedad durante los proximos dos anos.",
+  "cifras": [
+   {
+    "dato": "Duracion de las funciones del Directorio: dos anos",
+    "cita": "los cuales durarán en sus funciones por dos años",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026040280495": {
+  "fecha": "2026-04-23",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "LATAM Airlines reparte el Dividendo N°55",
+  "resumen": "En la Junta Ordinaria de Accionistas de LATAM Airlines Group S.A. celebrada el 23 de abril de 2026, se aprobó la distribución del Dividendo Nº55 definitivo y mínimo obligatorio. Este dividendo se pagará a contar del 14 de mayo de 2026 a los accionistas inscritos a la medianoche del 8 de mayo de 2026.",
+  "importancia": "El accionista recibirá un dividendo definitivo de US$0,0000661689498 por acción, el cual, sumado al dividendo provisorio anterior, completa el 30% de las utilidades líquidas distribuibles del ejercicio 2025.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo: US$37.995.268,60",
+    "cita": "US$37.995.268,60",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo por acción: US$0,0000661689498",
+    "cita": "US$0,0000661689498",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 14 de mayo de 2026",
+    "cita": "14 de mayo de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha límite de inscripción de accionistas: 8 de mayo de 2026",
+    "cita": "8 de mayo de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Número de acciones: 574.215.983.709",
+    "cita": "574.215.983.709",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

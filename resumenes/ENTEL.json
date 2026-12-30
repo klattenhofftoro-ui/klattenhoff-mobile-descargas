@@ -167,5 +167,40 @@
   "importancia": "Se trata de un trámite corporativo habitual sobre la administración interna de la empresa, sin impacto económico directo en las acciones.",
   "cifras": [],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026040278688": {
+  "fecha": "2026-04-22",
+  "materia": "Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones. Reparto de utilidades (pago de dividendos)",
+  "titulo": "Entel reparte un dividendo definitivo de $140 por acción",
+  "resumen": "En la Junta Ordinaria de Accionistas de Entel celebrada el 22 de abril de 2026, se acordó aprobar los estados financieros y repartir un dividendo definitivo en dinero. A los accionistas se les pagará un saldo líquido de $140 por acción el 30 de abril de 2026, tras descontar el dividendo provisorio pagado previamente.",
+  "importancia": "Los accionistas inscritos a la medianoche del quinto día hábil anterior al pago recibirán un dividendo definitivo líquido de $140 por acción el 30 de abril de 2026.",
+  "cifras": [
+   {
+    "dato": "Monto total del dividendo definitivo: $77.014.363.815",
+    "cita": "$ 77.014.363.815",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo definitivo por acción: $255",
+    "cita": "$255 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo provisorio pagado el 20 de noviembre de 2025: $34.731.967.995",
+    "cita": "$34.731.967.995",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo provisorio por acción: $115",
+    "cita": "$115 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto del dividendo por pagar por acción: $140",
+    "cita": "$140 por acción",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

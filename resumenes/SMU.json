@@ -158,5 +158,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026040281074": {
+  "fecha": "2026-04-23",
+  "materia": "Junta extraordinaria de accionistas, citaciones, acuerdos y proposiciones Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones.",
+  "titulo": "SMU reparte dividendo y renueva su directorio",
+  "resumen": "La junta de accionistas de SMU aprobó repartir un dividendo definitivo de $1.48337 por acción y eligió a los nuevos miembros del directorio por un período de tres años. Además, se acordó iniciar un nuevo programa de adquisición de acciones propias.",
+  "importancia": "Los accionistas recibirán el pago del dividendo definitivo a partir del 6 de mayo de 2026 y podrán participar en la nueva estructura de gobernanza y recompra de acciones.",
+  "cifras": [
+   {
+    "dato": "Monto del dividendo definitivo por acción: $1,48337",
+    "cita": "un dividendo de $1,48337 por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto total del dividendo definitivo: $8.513.593.104",
+    "cita": "cantidad total de $8.513.593.104",
+    "comprobada": true
+   },
+   {
+    "dato": "Suma de los dividendos del año equivalentes al 75% de las utilidades: $47.344.978.081",
+    "cita": "asciende a $47.344.978.081, que equivale al 75%",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo definitivo: 06 de mayo de 2026",
+    "cita": "pagará a contar del día 06 de mayo de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Número de acciones con derecho a dividendo: 5.712.359.097",
+    "cita": "Número de acciones: 5.712.359.097",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
