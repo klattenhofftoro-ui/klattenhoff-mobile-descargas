@@ -108,5 +108,30 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026040237550": {
+  "fecha": "2026-04-07",
+  "materia": "Otros",
+  "titulo": "Viña Concha y Toro adquiere 29.310.000 acciones",
+  "resumen": "Viña Concha y Toro informó que su oferta de compra de acciones en bloque expiró de forma exitosa. La empresa adquirirá 29.310.000 acciones a un precio de $925 cada una. La vigencia de la oferta fue entre el 17 de marzo y el 6 de abril de 2026.",
+  "importancia": "Superó la cantidad máxima de acciones a adquirir, por lo que la compra se realizará conforme a la prorrata efectiva determinada por la Bolsa.",
+  "cifras": [
+   {
+    "dato": "Precio de adquisición por acción: $925",
+    "cita": "$925 (novecientos veinticinco pesos) por acción.",
+    "comprobada": null
+   },
+   {
+    "dato": "Cantidad de acciones a adquirir: 29.310.000",
+    "cita": "29.310.000 acciones de la Sociedad",
+    "comprobada": null
+   },
+   {
+    "dato": "Total de acciones con órdenes de venta recibidas: 56.450.692",
+    "cita": "total de 56.450.692 acciones de la Sociedad",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

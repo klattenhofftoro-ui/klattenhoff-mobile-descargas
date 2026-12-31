@@ -93,5 +93,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026040261970": {
+  "fecha": "2026-04-15",
+  "materia": "Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones.",
+  "titulo": "Parque Arauco reparte dividendo definitivo de $45 por acción",
+  "resumen": "La Junta Ordinaria de Accionistas de Parque Arauco S.A., celebrada el 15 de abril de 2026, aprobó la distribución de un dividendo definitivo de $45 pesos por acción. Asimismo, se eligió a los nuevos miembros del Directorio y se ratificó la política de dividendos.",
+  "importancia": "Los accionistas recibirán un dividendo definitivo de $45 por acción a partir del 29 de abril de 2026, totalizando $55 por acción para el ejercicio 2025.",
+  "cifras": [
+   {
+    "dato": "Quórum de la Junta de Accionistas: 86,97%",
+    "cita": "se constituyó con un quórum de 86,97% de las acciones",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto del dividendo definitivo: $45 por acción",
+    "cita": "dividendo definitivo de $45 pesos por acción",
+    "comprobada": true
+   },
+   {
+    "dato": "Fecha de pago del dividendo definitivo: 29 de abril de 2026",
+    "cita": "pagadero a contar del día 29 de abril de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Registro de accionistas para derecho a dividendo: 23 de abril de 2026",
+    "cita": "sociedad a la medianoche del día 23 de abril de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Dividendo provisorio pagado previamente: $10 por acción",
+    "cita": "dividendo provisorio de $10 pesos por acción pagado",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
