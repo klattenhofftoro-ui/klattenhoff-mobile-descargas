@@ -108,5 +108,25 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026040260740": {
+  "fecha": "2026-04-15",
+  "materia": "Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones.",
+  "titulo": "CAP S.A. celebra Junta Ordinaria y elige nuevo Directorio",
+  "resumen": "CAP S.A. celebró su Junta Ordinaria de Accionistas el 15 de abril de 2026, aprobando la memoria, estados financieros y proponiendo no distribuir dividendos. Además, se eligió un nuevo Directorio que designó a Jorge Salvatierra Pacheco como Presidente y a Roberto de Andraca Adriasola como Vicepresidente.",
+  "importancia": "Los accionistas no recibirán pago de dividendos este periodo y se ha renovado la cúpula directiva de la compañía.",
+  "cifras": [
+   {
+    "dato": "Fecha de la Junta Ordinaria de Accionistas: 15 de abril de 2026",
+    "cita": "Santiago, 15 de abril de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Ejercicio financiero revisado: 2025",
+    "cita": "Estados Financieros del Ejercicio 2025",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
