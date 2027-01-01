@@ -217,5 +217,40 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026040229385": {
+  "fecha": "2026-04-02",
+  "materia": "Colocación de valores en mercados internacionales y/o nacionales",
+  "titulo": "Cencosud colocó bonos por 12,5 millones de UF en el mercado local",
+  "resumen": "Cencosud S.A. anunció la colocación en el mercado local de dos series de bonos al portador por un total de 12,5 millones de Unidades de Fomento. Se emitieron 7.000.000 de UF en Bonos Serie V con vencimiento en 2033 y 5.500.000 UF en Bonos Serie X con vencimiento en 2055. Los fondos recaudados se utilizarán para el refinanciamiento de pasivos de la empresa.",
+  "importancia": "Se trata de una gestión de deuda corporativa para refinanciar pasivos que no modifica directamente la cantidad de acciones ni implica repartos a los accionistas.",
+  "cifras": [
+   {
+    "dato": "Monto colocado en Bonos Serie V: 7.000.000 de Unidades de Fomento",
+    "cita": "suma total de 7.000.000 de Unidades de Fomento",
+    "comprobada": true
+   },
+   {
+    "dato": "Vencimiento de los Bonos Serie V: 15 de marzo de 2033",
+    "cita": "vencimiento al 15 de marzo de 2033.",
+    "comprobada": true
+   },
+   {
+    "dato": "Monto colocado en Bonos Serie X: 5.500.000 Unidades de Fomento",
+    "cita": "suma total de 5.500.000 Unidades de Fomento",
+    "comprobada": true
+   },
+   {
+    "dato": "Vencimiento de los Bonos Serie X: 15 de marzo de 2055",
+    "cita": "vencimiento al 15 de marzo de 2055.",
+    "comprobada": true
+   },
+   {
+    "dato": "Tasa de interés de colocación de Bonos Serie V: 2,75%",
+    "cita": "a una tasa de interés de 2,75%",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }

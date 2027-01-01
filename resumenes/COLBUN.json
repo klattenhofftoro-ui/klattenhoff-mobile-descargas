@@ -63,5 +63,40 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026040226646": {
+  "fecha": "2026-04-01",
+  "materia": "Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones.",
+  "titulo": "Colbún convoca a Junta de Accionistas y propone dividendo",
+  "resumen": "El Directorio de Colbún S.A. acordó convocar a Junta Ordinaria de Accionistas para el 29 de abril de 2026 para revisar la memoria anual, estados financieros, elección de directores y reparto de dividendos. Asimismo, propuso un dividendo definitivo y final equivalente a US$0,00089 por acción, correspondiente al 50% de la Utilidad Líquida Distribuible del año 2025. El pago se efectuará a contar del 15 de mayo de 2026.",
+  "importancia": "Los accionistas recibirán un dividendo definitivo de US$0,00089 por acción a partir del 15 de mayo de 2026, sujeto a la aprobación de la junta.",
+  "cifras": [
+   {
+    "dato": "Fecha de la Junta Ordinaria de Accionistas: 29 de abril de 2026",
+    "cita": "29 de abril de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Dividendo definitivo y final: US$15.588.387,27 (US$0,00089 por acción)",
+    "cita": "US$15.588.387,27, correspondiente a US$0,00089 por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Dividendo provisorio pagado: US$78.014.892,92 (US$0,00445 por acción)",
+    "cita": "US$ 78.014.892,92, correspondiente a US$ 0,00445 por acción",
+    "comprobada": null
+   },
+   {
+    "dato": "Dividendo total: US$93.603.280,19",
+    "cita": "un dividendo total de US$ 93.603.280,19",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de pago del dividendo: 15 de mayo de 2026",
+    "cita": "15 de mayo de 2026",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

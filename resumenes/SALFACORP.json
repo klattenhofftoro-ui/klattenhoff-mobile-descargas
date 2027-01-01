@@ -87,5 +87,35 @@
   "importancia": "Se trata de un cambio en el gobierno corporativo de la sociedad que no detalla efectos económicos o patrimoniales inmediatos para los accionistas.",
   "cifras": [],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026040225379": {
+  "fecha": "2026-04-01",
+  "materia": "Colocación de valores en mercados internacionales y/o nacionales",
+  "titulo": "Salfacorp coloca Bonos Serie W por UF 1.500.000",
+  "resumen": "Salfacorp S.A. informó la colocación en el mercado local de los Bonos Serie W por un total de UF 1.500.000, con un plazo de 7,5 años y una tasa de 3,7% anual. Los fondos se destinarán al refinanciamiento de pasivos y otros fines corporativos. La operación se realizó el 1 de abril de 2026.",
+  "importancia": "Los fondos obtenidos se utilizarán para refinanciar pasivos y para fines corporativos de la sociedad y sus filiales.",
+  "cifras": [
+   {
+    "dato": "Monto total de los Bonos Serie W: UF 1.500.000",
+    "cita": "UF 1.500.000",
+    "comprobada": null
+   },
+   {
+    "dato": "Plazo de los bonos: 7,5 años",
+    "cita": "7,5 años plazo",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de vencimiento de los bonos: 5 de julio de 2033",
+    "cita": "5 de julio de 2033",
+    "comprobada": null
+   },
+   {
+    "dato": "Tasa de colocación: 3,7% anual",
+    "cita": "3,7% anual",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

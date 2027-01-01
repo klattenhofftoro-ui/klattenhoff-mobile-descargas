@@ -83,5 +83,20 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026030223352": {
+  "fecha": "2026-03-31",
+  "materia": "Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones.",
+  "titulo": "Citacion a Junta Ordinaria de Accionistas de ENGIE",
+  "resumen": "El Directorio de ENGIE Energia Chile S.A. acordo citar a Junta Ordinaria de Accionistas para el 28 de abril de 2026. La reunion se realizara de forma hibrida, permitiendo la participacion y votacion presencial y a distancia. En la junta se trataran materias como la aprobacion de estados financieros, la distribucion de dividendos y la eleccion del Directorio.",
+  "importancia": "Es la convocatoria oficial para que los accionistas participen en las decisiones clave de la empresa y voten sobre los resultados y la distribucion de dividendos.",
+  "cifras": [
+   {
+    "dato": "Fecha de la Junta Ordinaria de Accionistas: 28 de abril de 2026 a las 9:30 hrs.",
+    "cita": "28 de abril de 2026 a las 9:30 hrs.",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
