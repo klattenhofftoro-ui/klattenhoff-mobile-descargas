@@ -268,5 +268,35 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026030214672": {
+  "fecha": "2026-03-27",
+  "materia": "Junta extraordinaria de accionistas, citaciones, acuerdos y proposiciones",
+  "titulo": "Cita a junta para cancelar acciones recompradas y disminuir capital",
+  "resumen": "El directorio de Enel Américas acordó citar a junta extraordinaria de accionistas para el 30 de abril de 2026. En la reunión se votará la cancelación anticipada de más de 4.291 millones de acciones adquiridas mediante su programa de recompra. Asimismo, se propondrá la correspondiente disminución del capital social de la compañía y la reforma de sus estatutos.",
+  "importancia": "De aprobarse, la anulación de las acciones recompradas reducirá el número total de acciones en circulación de la compañía y ajustará formalmente su capital social.",
+  "cifras": [
+   {
+    "dato": "Fecha de la junta extraordinaria de accionistas: 30 de abril de 2026",
+    "cita": "Junta Extraordinaria de Accionistas para el día 30 de abril de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Acciones propias a cancelar: 4.291.195.581 acciones",
+    "cita": "cancelación anticipada de las 4.291.195.581 acciones de propia emisión",
+    "comprobada": true
+   },
+   {
+    "dato": "Capital social previo a la disminución: US$15.799.226.825",
+    "cita": "disminución del capital social de US$15.799.226.825",
+    "comprobada": true
+   },
+   {
+    "dato": "Nuevo capital social propuesto: US$15.327.282.763",
+    "cita": "a US$15.327.282.763, dividido en 102.988.693.949 acciones ordinarias",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }
