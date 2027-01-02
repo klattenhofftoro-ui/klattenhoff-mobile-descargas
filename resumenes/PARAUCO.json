@@ -128,5 +128,30 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026030211595": {
+  "fecha": "2026-03-26",
+  "materia": "Junta ordinaria de accionistas, citaciones, acuerdos y proposiciones.",
+  "titulo": "Convocatoria a Junta Ordinaria de Accionistas para el 15 de abril de 2026",
+  "resumen": "El Directorio de Parque Arauco citó a Junta Ordinaria de Accionistas para el 15 de abril de 2026 a las 11:00 horas, la que se realizará de forma 100% remota. En la asamblea se abordará la distribución de utilidades, la política de dividendos, la elección de Directorio y la aprobación de los estados financieros de 2025. Podrán participar y votar los accionistas que se encuentren inscritos en el registro de la sociedad a la medianoche del 9 de abril de 2026.",
+  "importancia": "Permite a los accionistas participar a distancia y votar en decisiones clave para la compañía, tales como el reparto de dividendos y la elección del Directorio.",
+  "cifras": [
+   {
+    "dato": "Fecha y hora de la junta: 15 de abril de 2026 a las 11:00 horas",
+    "cita": "para el día 15 de abril de 2026, a las 11:00 horas",
+    "comprobada": true
+   },
+   {
+    "dato": "Plazo de registro para tener derecho a voto: medianoche del 9 de abril de 2026",
+    "cita": "inscritos a la medianoche del día 9 de abril de 2026",
+    "comprobada": true
+   },
+   {
+    "dato": "Cierre del ejercicio financiero a someter a aprobación: 31 de diciembre de 2025",
+    "cita": "correspondientes al ejercicio finalizado al 31 de diciembre de 2025",
+    "comprobada": true
+   }
+  ],
+  "modelo": "gemini-3.8-flash"
  }
 }

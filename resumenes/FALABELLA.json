@@ -92,5 +92,14 @@
    }
   ],
   "modelo": "gemini-3.5-flash-lite"
+ },
+ "2026030187464": {
+  "fecha": "2026-03-18",
+  "materia": "Cambios en la administración",
+  "titulo": "Falabella elige a Fernando de Peña como presidente del directorio",
+  "resumen": "El directorio de Falabella S.A. acordó designar a Fernando de Peña Iver como presidente y a Juan Carlos Cortés Solari como vicepresidente de la mesa y de la sociedad. Además, la directora independiente Carolina Schmidt nombró a Juan Pablo del Río Goudie y a Tomás Müller Benoit para conformar junto a ella el Comité de Directores. Las designaciones se hicieron efectivas en la sesión de directorio celebrada el día de la comunicación.",
+  "importancia": "Es una designación interna de cargos y gobierno corporativo sin un efecto financiero directo ni inmediato para los accionistas.",
+  "cifras": [],
+  "modelo": "gemini-3.8-flash"
  }
 }

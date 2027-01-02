@@ -113,5 +113,35 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026030210341": {
+  "fecha": "2026-03-26",
+  "materia": "Reparto de utilidades (pago de dividendos)",
+  "titulo": "Propuesta de dividendo de US$ 0,1265 por acción",
+  "resumen": "El Directorio de Empresas Copec acordó proponer a la Junta Ordinaria de Accionistas el pago de un dividendo definitivo mínimo obligatorio con cargo a los resultados del ejercicio 2025. Este dividendo será de US$ 0,1265 por acción y se pagará a contar del 14 de mayo de 2026. La junta de accionistas se citará para el 29 de abril próximo.",
+  "importancia": "Los accionistas recibirán el pago del dividendo a contar del 14 de mayo de 2026, el cual no tiene efecto en la situación financiera de la Compañía.",
+  "cifras": [
+   {
+    "dato": "Dividendo Nº 50: US$ 0,1265 por acción",
+    "cita": "Dividendo Nº 50, de US$ 0,1265 por acción, serie única.",
+    "comprobada": null
+   },
+   {
+    "dato": "Fecha de publicación del tipo de cambio: 8 de mayo de 2026",
+    "cita": "que aparezca publicado en el Diario Oficial el 8 de mayo de 2026.",
+    "comprobada": null
+   },
+   {
+    "dato": "Pago del dividendo: a contar del 14 de mayo de 2026",
+    "cita": "a contar del 14 de mayo de 2026",
+    "comprobada": null
+   },
+   {
+    "dato": "Cierre de inscripciones en el Registro de Accionistas: medianoche del 8 de mayo de 2026",
+    "cita": "medianoche del 8 de mayo de 2026.",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }

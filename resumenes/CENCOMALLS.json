@@ -148,5 +148,30 @@
    }
   ],
   "modelo": "gemini-3.8-flash"
+ },
+ "2026030206913": {
+  "fecha": "2026-03-25",
+  "materia": "Activos o paquetes accionarios, adquisición o enajenación",
+  "titulo": "Cencosud Shopping adquiere el 51% del Centro Comercial Plaza Central",
+  "resumen": "Cencosud Shopping S.A. informó que su filial Cencosud Col Shopping S.A. suscribió un contrato para la adquisición indirecta del 51% del Centro Comercial Plaza Central en Bogotá, Colombia. El cese de reserva sobre esta operación fue comunicado a la Comisión para el Mercado Financiero el 25 de marzo de 2026.",
+  "importancia": "Se espera que la adquisición tenga un efecto favorable en los resultados consolidados de la Sociedad, sin que a la fecha se puedan cuantificar con precisión tales efectos.",
+  "cifras": [
+   {
+    "dato": "Adquisición del porcentaje indirecto del Centro Comercial Plaza Central: 51%",
+    "cita": "indirecta por parte de la Sociedad del 51% del Centro Comercial Plaza Central",
+    "comprobada": null
+   },
+   {
+    "dato": "Precio total de la compraventa: 459.000 millones de pesos colombianos",
+    "cita": "asciende a la suma total de 459.000 millones de pesos colombianos",
+    "comprobada": null
+   },
+   {
+    "dato": "Precio en dólares de los Estados Unidos de América: 124,5 millones",
+    "cita": "$124,5 millones de dólares de los Estados Unidos de América",
+    "comprobada": null
+   }
+  ],
+  "modelo": "gemini-3.5-flash-lite"
  }
 }
